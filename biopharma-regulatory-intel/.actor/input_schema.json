@@ -83,8 +83,7 @@
       "type": "string",
       "description": "Not required for standard runs (free keyless quota: 240 req/min). Supply your free key from open.fda.gov only for high-volume batch runs.",
       "editor": "textfield",
-      "isSecret": true,
-      "default": ""
+      "isSecret": true
     }
   }
 }
