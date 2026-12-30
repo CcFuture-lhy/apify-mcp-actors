@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Biopharma Regulatory Intelligence Dataset",
+  "description": "Structured cross-correlated drug dossiers (ClinicalTrials.gov v2 + openFDA Drugs@FDA, Recalls & FAERS) or clinical catalyst screening records.",
+  "type": "object",
+  "properties": {
+    "intelligenceDataset": {
+      "type": "string",
+      "title": "Regulatory Intelligence Dataset",
+      "description": "Default dataset containing one structured dossier per drug or one record per clinical catalyst.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summaryReport": {
+      "type": "string",
+      "title": "Run Summary",
+      "description": "Aggregate summary stored in the default Key-Value Store.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}

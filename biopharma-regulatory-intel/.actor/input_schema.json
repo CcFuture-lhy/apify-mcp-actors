@@ -1,0 +1,90 @@
+{
+  "title": "Biopharma Drug & Clinical Catalyst Intelligence Input",
+  "description": "Build cross-correlated drug dossiers (ClinicalTrials.gov v2 + openFDA approvals, recalls & FAERS safety signals) OR run targeted clinical catalyst screening.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Execution Mode",
+      "type": "string",
+      "description": "Choose 'drug_dossier' for multi-source per-drug intelligence, or 'catalyst_screen' to screen active clinical trial catalysts by condition/sponsor.",
+      "enum": [
+        "drug_dossier",
+        "catalyst_screen"
+      ],
+      "default": "drug_dossier"
+    },
+    "drugNames": {
+      "title": "Drug or Compound Names (for drug_dossier mode)",
+      "type": "array",
+      "description": "Generic or brand drug names to cross-correlate across ClinicalTrials.gov v2 and openFDA (e.g., semaglutide, pembrolizumab, tirzepatide).",
+      "editor": "stringList",
+      "prefill": [
+        "semaglutide",
+        "pembrolizumab"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "condition": {
+      "title": "Therapeutic Condition (for catalyst_screen mode)",
+      "type": "string",
+      "description": "Disease or therapeutic area filter for ClinicalTrials.gov v2 (e.g., 'non-small cell lung cancer', 'obesity', 'Alzheimer').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "sponsor": {
+      "title": "Sponsor / Biopharma Company Filter (optional)",
+      "type": "string",
+      "description": "Optional sponsor organization filter (e.g., 'Eli Lilly', 'Novo Nordisk', 'Merck').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "trialStatus": {
+      "title": "Clinical Trial Status Filter",
+      "type": "string",
+      "description": "ClinicalTrials.gov v2 overall status filter (e.g., RECRUITING, ACTIVE_NOT_RECRUITING, COMPLETED, or ALL).",
+      "enum": [
+        "RECRUITING",
+        "ACTIVE_NOT_RECRUITING",
+        "NOT_YET_RECRUITING",
+        "COMPLETED",
+        "ALL"
+      ],
+      "default": "RECRUITING"
+    },
+    "maxTrialsPerDrug": {
+      "title": "Max Clinical Trials per Drug / Screen",
+      "type": "integer",
+      "description": "Maximum number of ClinicalTrials.gov v2 records to include per query (1–50).",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "maxRecalls": {
+      "title": "Max FDA Recall Records per Drug",
+      "type": "integer",
+      "description": "Maximum openFDA enforcement recall reports returned per drug (1–25).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 25
+    },
+    "topAdverseReactions": {
+      "title": "Top FAERS Adverse Reaction Terms",
+      "type": "integer",
+      "description": "Number of top MedDRA adverse reaction terms aggregated from openFDA FAERS (1–25).",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 25
+    },
+    "openFdaApiKey": {
+      "title": "Optional openFDA API Key",
+      "type": "string",
+      "description": "Not required for standard runs (free keyless quota: 240 req/min). Supply your free key from open.fda.gov only for high-volume batch runs.",
+      "editor": "textfield",
+      "isSecret": true,
+      "default": ""
+    }
+  }
+}

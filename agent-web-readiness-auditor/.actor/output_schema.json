@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Agentic Web Readiness Audit Results",
+  "description": "Structured per-domain AI readiness scores, protocol discovery checks, 16-bot crawler matrix, security posture, remediation tasks, and optional starter artifacts.",
+  "type": "object",
+  "properties": {
+    "auditResults": {
+      "type": "string",
+      "title": "Audit Dataset",
+      "description": "Default dataset containing one structured JSON audit record per domain.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summaryReport": {
+      "type": "string",
+      "title": "Run Summary",
+      "description": "Aggregate benchmark summary stored in the default Key-Value Store.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}

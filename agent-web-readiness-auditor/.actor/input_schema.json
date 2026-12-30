@@ -1,0 +1,54 @@
+{
+  "title": "Agentic Web & AI-Discovery Readiness Auditor Input",
+  "description": "Configure one or more public websites to audit across A2A/MCP agent discovery, llms.txt, AI crawler rules, semantic signals, and HTTP security posture.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target Website URLs or Domains",
+      "type": "array",
+      "description": "List of public website URLs or domains to audit (e.g., https://stripe.com, https://docs.anthropic.com). Max 500 per run.",
+      "editor": "stringList",
+      "prefill": [
+        "https://docs.anthropic.com",
+        "https://stripe.com",
+        "https://apify.com"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "generateArtifacts": {
+      "title": "Generate Starter llms.txt & A2A agent.json",
+      "type": "boolean",
+      "description": "When enabled, synthesizes ready-to-commit llms.txt and /.well-known/agent.json starter drafts from each domain's live metadata (billed as an additional PPE event).",
+      "default": true
+    },
+    "concurrency": {
+      "title": "Max Concurrent Domains",
+      "type": "integer",
+      "description": "Number of domains audited concurrently (1–15). Keep moderate for polite crawling.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 15
+    },
+    "timeoutSeconds": {
+      "title": "HTTP Request Timeout (Seconds)",
+      "type": "number",
+      "description": "Per-endpoint HTTP timeout in seconds.",
+      "default": 12,
+      "minimum": 3,
+      "maximum": 30
+    },
+    "userAgent": {
+      "title": "Custom User-Agent Header",
+      "type": "string",
+      "description": "Polite User-Agent string sent with public HTTP requests.",
+      "editor": "textfield",
+      "default": "AgentReadinessAuditor/1.0 (+https://github.com/CcFuture-lhy/apify-mcp-actors)"
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

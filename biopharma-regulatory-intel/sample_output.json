@@ -1,0 +1,2326 @@
+[
+  {
+    "drug_name": "semaglutide",
+    "generated_at": "2026-12-30T09:56:51.594445+00:00",
+    "assessment": {
+      "regulatory_maturity": "fda_approved",
+      "clinical_momentum": "high",
+      "safety_risk_level": "elevated",
+      "risk_flags": [
+        "60 total FDA enforcement recall record(s) matched.",
+        "Elevated serious adverse event ratio (76% across 8,259 FAERS reports)."
+      ],
+      "nearest_catalyst": {
+        "nct_id": "NCT07668388",
+        "primary_completion_date": "2027-10-04",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "RECRUITING",
+        "lead_sponsor": "Novo Nordisk A/S",
+        "enrollment": 300,
+        "brief_title": "A Research Study Comparing How Well Different Doses of the Medicine UBT251 Lower Blood Sugar in People With Type 2 Diabetes",
+        "url": "https://clinicaltrials.gov/study/NCT07668388"
+      },
+      "executive_summary": "semaglutide: regulatory_maturity=fda_approved (7 Drugs@FDA apps), 193 matching ClinicalTrials.gov studies (momentum=high), 60 FDA recall(s), 8,259 FAERS reports (76% serious). Nearest primary completion catalyst: NCT07668388 (2027-10-04). Top FAERS reactions: NAUSEA, VOMITING, DIARRHOEA."
+    },
+    "clinical_trials": {
+      "source": "ClinicalTrials.gov API v2",
+      "total_matching_studies": 193,
+      "returned_count": 10,
+      "phase_distribution": {
+        "PHASE3": 5,
+        "PHASE2": 3,
+        "NA": 1,
+        "PHASE4": 1
+      },
+      "upcoming_catalysts": [
+        {
+          "nct_id": "NCT07668388",
+          "primary_completion_date": "2027-10-04",
+          "phases": [
+            "PHASE2"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Novo Nordisk A/S",
+          "enrollment": 300,
+          "brief_title": "A Research Study Comparing How Well Different Doses of the Medicine UBT251 Lower Blood Sugar in People With Type 2 Diabetes",
+          "url": "https://clinicaltrials.gov/study/NCT07668388"
+        },
+        {
+          "nct_id": "NCT06856928",
+          "primary_completion_date": "2027-12",
+          "phases": [],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "University of Colorado, Denver",
+          "enrollment": 16,
+          "brief_title": "Impact of Antiobesity Medications on Appetite and Appetite-related Hormones and Metabolites.",
+          "url": "https://clinicaltrials.gov/study/NCT06856928"
+        },
+        {
+          "nct_id": "NCT06499857",
+          "primary_completion_date": "2027-12",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "University of Chicago",
+          "enrollment": 200,
+          "brief_title": "Semaglutide for Metabolic Intervention and Adipose Loss to Treat Atrial Fibrillation",
+          "url": "https://clinicaltrials.gov/study/NCT06499857"
+        },
+        {
+          "nct_id": "NCT08009859",
+          "primary_completion_date": "2027-12-10",
+          "phases": [
+            "PHASE2"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Cascade Pharmaceuticals, Inc",
+          "enrollment": 240,
+          "brief_title": "A Study on the Treatment of Overweight or Obesity With CS0159 Tablet Combined With Semaglutide Injection",
+          "url": "https://clinicaltrials.gov/study/NCT08009859"
+        },
+        {
+          "nct_id": "NCT07213466",
+          "primary_completion_date": "2028-02-01",
+          "phases": [
+            "PHASE4"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Mayo Clinic",
+          "enrollment": 100,
+          "brief_title": "Individualized Pharmacological Approach to Obesity in Patients With Bipolar Disorder",
+          "url": "https://clinicaltrials.gov/study/NCT07213466"
+        },
+        {
+          "nct_id": "NCT07845500",
+          "primary_completion_date": "2028-02-16",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Pfizer",
+          "enrollment": 660,
+          "brief_title": "A Study to Learn About Switching to a Monthly Study Medicine Called Berobenatide (PF-08653944) to Help Keep Weight Off in People With Overweight or Obesity",
+          "url": "https://clinicaltrials.gov/study/NCT07845500"
+        },
+        {
+          "nct_id": "NCT07662213",
+          "primary_completion_date": "2028-05-23",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "AstraZeneca",
+          "enrollment": 1200,
+          "brief_title": "A Study to Find Out if the Study Drug Elecoglipron Helps Adults With Type 2 Diabetes Mellitus by Comparing it With Semaglutide, a Medicine Already Used to Treat Type 2 Diabetes Mellitus",
+          "url": "https://clinicaltrials.gov/study/NCT07662213"
+        },
+        {
+          "nct_id": "NCT07855900",
+          "primary_completion_date": "2029-11-06",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Boehringer Ingelheim",
+          "enrollment": 350,
+          "brief_title": "SYNCHRONIZE®-START- A Study to Test Whether Survodutide Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight",
+          "url": "https://clinicaltrials.gov/study/NCT07855900"
+        },
+        {
+          "nct_id": "NCT06903923",
+          "primary_completion_date": "2030-02-28",
+          "phases": [
+            "PHASE2"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "University of Virginia",
+          "enrollment": 120,
+          "brief_title": "Bone Metabolism in 12-21 Year Olds Undergoing Glucagon Like Peptide (GLP)-1 Receptor Agonist Therapy",
+          "url": "https://clinicaltrials.gov/study/NCT06903923"
+        },
+        {
+          "nct_id": "NCT07253285",
+          "primary_completion_date": "2030-03-20",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Novo Nordisk A/S",
+          "enrollment": 460,
+          "brief_title": "A Research Study on How Well Cagrilintide and CagriSema Work in Children and Adolescents With Excess Body Weight",
+          "url": "https://clinicaltrials.gov/study/NCT07253285"
+        }
+      ],
+      "studies": [
+        {
+          "nct_id": "NCT07845500",
+          "url": "https://clinicaltrials.gov/study/NCT07845500",
+          "brief_title": "A Study to Learn About Switching to a Monthly Study Medicine Called Berobenatide (PF-08653944) to Help Keep Weight Off in People With Overweight or Obesity",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 660,
+          "lead_sponsor": "Pfizer",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Obesity",
+            "Overweight and/or Obesity",
+            "Overweight",
+            "Treatment Of Obesity"
+          ],
+          "interventions": [
+            {
+              "name": "Semaglutide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Berobenatide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Tirzepatide",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-09-30",
+          "primary_completion_date": "2028-02-16",
+          "completion_date": "2028-02-16",
+          "last_update_post_date": "2026-12-29"
+        },
+        {
+          "nct_id": "NCT06903923",
+          "url": "https://clinicaltrials.gov/study/NCT06903923",
+          "brief_title": "Bone Metabolism in 12-21 Year Olds Undergoing Glucagon Like Peptide (GLP)-1 Receptor Agonist Therapy",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 120,
+          "lead_sponsor": "University of Virginia",
+          "lead_sponsor_class": "OTHER",
+          "conditions": [
+            "Obesity in Children",
+            "Bone Strength",
+            "GLP - 1",
+            "Lifestyle Modification",
+            "Bone Density",
+            "Obesity"
+          ],
+          "interventions": [
+            {
+              "name": "GLP-1 receptor agonist",
+              "type": "DRUG"
+            },
+            {
+              "name": "Lifestyle intervention",
+              "type": "BEHAVIORAL"
+            }
+          ],
+          "start_date": "2025-03-01",
+          "primary_completion_date": "2030-02-28",
+          "completion_date": "2030-04-30",
+          "last_update_post_date": "2026-12-28"
+        },
+        {
+          "nct_id": "NCT06856928",
+          "url": "https://clinicaltrials.gov/study/NCT06856928",
+          "brief_title": "Impact of Antiobesity Medications on Appetite and Appetite-related Hormones and Metabolites.",
+          "overall_status": "RECRUITING",
+          "phases": [],
+          "study_type": "OBSERVATIONAL",
+          "enrollment": 16,
+          "lead_sponsor": "University of Colorado, Denver",
+          "lead_sponsor_class": "OTHER",
+          "conditions": [
+            "Obesity; Drug"
+          ],
+          "interventions": [
+            {
+              "name": "Meal Challenge",
+              "type": "OTHER"
+            }
+          ],
+          "start_date": "2025-03-01",
+          "primary_completion_date": "2027-12",
+          "completion_date": "2027-12",
+          "last_update_post_date": "2026-12-28"
+        },
+        {
+          "nct_id": "NCT07662213",
+          "url": "https://clinicaltrials.gov/study/NCT07662213",
+          "brief_title": "A Study to Find Out if the Study Drug Elecoglipron Helps Adults With Type 2 Diabetes Mellitus by Comparing it With Semaglutide, a Medicine Already Used to Treat Type 2 Diabetes Mellitus",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 1200,
+          "lead_sponsor": "AstraZeneca",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Type 2 Diabetes Mellitus"
+          ],
+          "interventions": [
+            {
+              "name": "Elecoglipron",
+              "type": "DRUG"
+            },
+            {
+              "name": "Semaglutide",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-07-06",
+          "primary_completion_date": "2028-05-23",
+          "completion_date": "2028-05-23",
+          "last_update_post_date": "2026-12-28"
+        },
+        {
+          "nct_id": "NCT06499857",
+          "url": "https://clinicaltrials.gov/study/NCT06499857",
+          "brief_title": "Semaglutide for Metabolic Intervention and Adipose Loss to Treat Atrial Fibrillation",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 200,
+          "lead_sponsor": "University of Chicago",
+          "lead_sponsor_class": "OTHER",
+          "conditions": [
+            "Overweight or Obesity",
+            "Atrial Fibrillation"
+          ],
+          "interventions": [
+            {
+              "name": "Semaglutide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2025-04-14",
+          "primary_completion_date": "2027-12",
+          "completion_date": "2028-06",
+          "last_update_post_date": "2026-12-28"
+        },
+        {
+          "nct_id": "NCT07855900",
+          "url": "https://clinicaltrials.gov/study/NCT07855900",
+          "brief_title": "SYNCHRONIZE®-START- A Study to Test Whether Survodutide Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 350,
+          "lead_sponsor": "Boehringer Ingelheim",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Obesity"
+          ],
+          "interventions": [
+            {
+              "name": "Survodutide",
+              "type": "COMBINATION_PRODUCT"
+            }
+          ],
+          "start_date": "2026-12-03",
+          "primary_completion_date": "2029-11-06",
+          "completion_date": "2029-11-06",
+          "last_update_post_date": "2026-12-28"
+        },
+        {
+          "nct_id": "NCT08009859",
+          "url": "https://clinicaltrials.gov/study/NCT08009859",
+          "brief_title": "A Study on the Treatment of Overweight or Obesity With CS0159 Tablet Combined With Semaglutide Injection",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 240,
+          "lead_sponsor": "Cascade Pharmaceuticals, Inc",
+          "lead_sponsor_class": "OTHER",
+          "conditions": [
+            "Overweight or Obesity"
+          ],
+          "interventions": [
+            {
+              "name": "Semaglutide",
+              "type": "DRUG"
+            },
+            {
+              "name": "CS0159",
+              "type": "DRUG"
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-12-10",
+          "primary_completion_date": "2027-12-10",
+          "completion_date": "2028-03-10",
+          "last_update_post_date": "2026-12-28"
+        },
+        {
+          "nct_id": "NCT07253285",
+          "url": "https://clinicaltrials.gov/study/NCT07253285",
+          "brief_title": "A Research Study on How Well Cagrilintide and CagriSema Work in Children and Adolescents With Excess Body Weight",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 460,
+          "lead_sponsor": "Novo Nordisk A/S",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Overweight",
+            "Obesity"
+          ],
+          "interventions": [
+            {
+              "name": "Cagrilintide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Semaglutide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Placebo cagrilintide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Placebo semaglutide",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-01-08",
+          "primary_completion_date": "2030-03-20",
+          "completion_date": "2033-09-20",
+          "last_update_post_date": "2026-12-22"
+        },
+        {
+          "nct_id": "NCT07213466",
+          "url": "https://clinicaltrials.gov/study/NCT07213466",
+          "brief_title": "Individualized Pharmacological Approach to Obesity in Patients With Bipolar Disorder",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE4"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 100,
+          "lead_sponsor": "Mayo Clinic",
+          "lead_sponsor_class": "OTHER",
+          "conditions": [
+            "Bipolar I Disorder",
+            "Bipolar II Disorder",
+            "Schizo Affective Disorder",
+            "Obesity",
+            "Weight Loss",
+            "GLP - 1"
+          ],
+          "interventions": [
+            {
+              "name": "Group Therapy Program",
+              "type": "BEHAVIORAL"
+            },
+            {
+              "name": "semaglutide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Phentermine-Topiramate",
+              "type": "DRUG"
+            },
+            {
+              "name": "naltrexone and bupropion (combination)",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-01-19",
+          "primary_completion_date": "2028-02-01",
+          "completion_date": "2029-02-01",
+          "last_update_post_date": "2026-12-22"
+        },
+        {
+          "nct_id": "NCT07668388",
+          "url": "https://clinicaltrials.gov/study/NCT07668388",
+          "brief_title": "A Research Study Comparing How Well Different Doses of the Medicine UBT251 Lower Blood Sugar in People With Type 2 Diabetes",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 300,
+          "lead_sponsor": "Novo Nordisk A/S",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Diabetes Mellitus, Type 2"
+          ],
+          "interventions": [
+            {
+              "name": "UBT251",
+              "type": "DRUG"
+            },
+            {
+              "name": "UBT251 Placebo",
+              "type": "DRUG"
+            },
+            {
+              "name": "Semaglutide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Semaglutide Placebo",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-06-22",
+          "primary_completion_date": "2027-10-04",
+          "completion_date": "2027-11-15",
+          "last_update_post_date": "2026-12-22"
+        }
+      ],
+      "error": null
+    },
+    "fda_approvals": {
+      "source": "openFDA Drugs@FDA",
+      "total_applications": 7,
+      "applications": [
+        {
+          "application_number": "ANDA220314",
+          "sponsor_name": "APOTEX INC",
+          "brand_names": [],
+          "generic_names": [],
+          "routes": [],
+          "original_approval_date": "20260407",
+          "product_count": 3,
+          "sample_products": [
+            {
+              "brand_name": "SEMAGLUTIDE",
+              "dosage_form": "INJECTION",
+              "marketing_status": "None (Tentative Approval)"
+            },
+            {
+              "brand_name": "SEMAGLUTIDE",
+              "dosage_form": "INJECTION",
+              "marketing_status": "None (Tentative Approval)"
+            },
+            {
+              "brand_name": "SEMAGLUTIDE",
+              "dosage_form": "INJECTION",
+              "marketing_status": "None (Tentative Approval)"
+            }
+          ]
+        },
+        {
+          "application_number": "NDA213051",
+          "sponsor_name": "NOVO",
+          "brand_names": [
+            "OZEMPIC",
+            "RYBELSUS"
+          ],
+          "generic_names": [
+            "ORAL SEMAGLUTIDE"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "original_approval_date": "20190920",
+          "product_count": 6,
+          "sample_products": [
+            {
+              "brand_name": "OZEMPIC",
+              "dosage_form": "TABLET",
+              "marketing_status": "Prescription"
+            },
+            {
+              "brand_name": "OZEMPIC",
+              "dosage_form": "TABLET",
+              "marketing_status": "Prescription"
+            },
+            {
+              "brand_name": "RYBELSUS",
+              "dosage_form": "TABLET",
+              "marketing_status": "Prescription"
+            }
+          ]
+        },
+        {
+          "application_number": "NDA209637",
+          "sponsor_name": "NOVO",
+          "brand_names": [
+            "OZEMPIC"
+          ],
+          "generic_names": [
+            "SEMAGLUTIDE"
+          ],
+          "routes": [
+            "SUBCUTANEOUS"
+          ],
+          "original_approval_date": "20171205",
+          "product_count": 7,
+          "sample_products": [
+            {
+              "brand_name": "OZEMPIC",
+              "dosage_form": "SOLUTION",
+              "marketing_status": "Prescription"
+            },
+            {
+              "brand_name": "OZEMPIC",
+              "dosage_form": "SOLUTION",
+              "marketing_status": "Discontinued"
+            },
+            {
+              "brand_name": "OZEMPIC",
+              "dosage_form": "SOLUTION",
+              "marketing_status": "Prescription"
+            }
+          ]
+        },
+        {
+          "application_number": "NDA220573",
+          "sponsor_name": "NOVO NORDISK INC",
+          "brand_names": [
+            "GLEMWAY"
+          ],
+          "generic_names": [
+            "SEMAGLUTIDE AND CAGRILINTIDE"
+          ],
+          "routes": [
+            "SUBCUTANEOUS"
+          ],
+          "original_approval_date": "20261217",
+          "product_count": 5,
+          "sample_products": [
+            {
+              "brand_name": "GLEMWAY",
+              "dosage_form": "INJECTION",
+              "marketing_status": "Prescription"
+            },
+            {
+              "brand_name": "GLEMWAY",
+              "dosage_form": "INJECTION",
+              "marketing_status": "Prescription"
+            },
+            {
+              "brand_name": "GLEMWAY",
+              "dosage_form": "INJECTION",
+              "marketing_status": "Prescription"
+            }
+          ]
+        },
+        {
+          "application_number": "NDA218316",
+          "sponsor_name": "NOVO",
+          "brand_names": [
+            "WEGOVY"
+          ],
+          "generic_names": [
+            "SEMAGLUTIDE"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "original_approval_date": "20251222",
+          "product_count": 4,
+          "sample_products": [
+            {
+              "brand_name": "WEGOVY",
+              "dosage_form": "TABLET",
+              "marketing_status": "Prescription"
+            },
+            {
+              "brand_name": "WEGOVY",
+              "dosage_form": "TABLET",
+              "marketing_status": "Prescription"
+            },
+            {
+              "brand_name": "WEGOVY",
+              "dosage_form": "TABLET",
+              "marketing_status": "Prescription"
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    "fda_recalls": {
+      "source": "openFDA Drug Enforcement",
+      "total_recalls": 60,
+      "class_counts": {
+        "Class I": 0,
+        "Class II": 5,
+        "Class III": 0
+      },
+      "recalls": [
+        {
+          "recall_number": "D-0140-2027",
+          "classification": "Class II",
+          "status": "Ongoing",
+          "report_date": "20261111",
+          "recalling_firm": "Victory Medical Center Pharmacy",
+          "voluntary_mandated": "Voluntary: Firm initiated",
+          "reason_for_recall": "Lack of Processing Controls",
+          "product_description": "SEMAGLUTIDE/L-CARNITINE 5/50MG/ML (1ML MDV), VMC, Victory Medical Center Pharmacy, Austin, Texas",
+          "distribution_pattern": "CO, FL, TX"
+        },
+        {
+          "recall_number": "D-0141-2027",
+          "classification": "Class II",
+          "status": "Ongoing",
+          "report_date": "20261111",
+          "recalling_firm": "Victory Medical Center Pharmacy",
+          "voluntary_mandated": "Voluntary: Firm initiated",
+          "reason_for_recall": "Lack of Processing Controls",
+          "product_description": "SEMAGLUTIDE/L-CARNITINE 5/50MG/ML (3ML MDV), VMC, Victory Medical Center Pharmacy, Austin, Texas",
+          "distribution_pattern": "CO, FL, TX"
+        },
+        {
+          "recall_number": "D-0139-2027",
+          "classification": "Class II",
+          "status": "Ongoing",
+          "report_date": "20261111",
+          "recalling_firm": "Victory Medical Center Pharmacy",
+          "voluntary_mandated": "Voluntary: Firm initiated",
+          "reason_for_recall": "Lack of Processing Controls",
+          "product_description": "SEMAGLUTIDE/L-CARNITINE 2.5/25MG/ML **1ML** MDV, VMC, Victory Medical Center Pharmacy, Austin, Texas",
+          "distribution_pattern": "CO, FL, TX"
+        },
+        {
+          "recall_number": "D-0026-2027",
+          "classification": "Class II",
+          "status": "Ongoing",
+          "report_date": "20261014",
+          "recalling_firm": "Carolina Infusion, LLC",
+          "voluntary_mandated": "Voluntary: Firm initiated",
+          "reason_for_recall": "Lack of Assurance of Sterility: Related to formulation using bacteriostic water; Related to processing equipment used in compounded product.",
+          "product_description": "SEMAGLUTIDE/CYANOCOBALAMIN 9/2 MG/ML INJECTABLE, Packaged in single-use dosage syringes, total mL dispensed based on dosage per specific patient prescription, Carolina Infusion LLC, 95 Bees Creek Road, Ridgeland, SC 29936",
+          "distribution_pattern": "Nationwide within the U.S"
+        },
+        {
+          "recall_number": "D-0019-2027",
+          "classification": "Class II",
+          "status": "Ongoing",
+          "report_date": "20261014",
+          "recalling_firm": "Carolina Infusion, LLC",
+          "voluntary_mandated": "Voluntary: Firm initiated",
+          "reason_for_recall": "Lack of Assurance of Sterility: Related to formulation using bacteriostic water; Related to processing equipment used in compounded product.",
+          "product_description": "SEMAGLUTIDE/CYANOCOBALAMIN 3/2 MG/ML INJECTABLE,  Packaged in single-use dosage syringes, total mL dispensed based on dosage per specific patient prescription, Carolina Infusion LLC, 95 Bees Creek Road, Ridgeland, SC 29936",
+          "distribution_pattern": "Nationwide within the U.S"
+        }
+      ],
+      "error": null
+    },
+    "faers_pharmacovigilance": {
+      "source": "openFDA FAERS",
+      "total_reports": 8259,
+      "serious_reports": 6257,
+      "non_serious_reports": 2002,
+      "serious_ratio": 0.758,
+      "top_adverse_reactions": [
+        {
+          "reaction": "NAUSEA",
+          "report_count": 1159
+        },
+        {
+          "reaction": "VOMITING",
+          "report_count": 1019
+        },
+        {
+          "reaction": "DIARRHOEA",
+          "report_count": 688
+        },
+        {
+          "reaction": "OFF LABEL USE",
+          "report_count": 523
+        },
+        {
+          "reaction": "DRUG INEFFECTIVE",
+          "report_count": 513
+        },
+        {
+          "reaction": "FATIGUE",
+          "report_count": 485
+        },
+        {
+          "reaction": "WEIGHT DECREASED",
+          "report_count": 459
+        },
+        {
+          "reaction": "DYSPNOEA",
+          "report_count": 422
+        },
+        {
+          "reaction": "ACUTE KIDNEY INJURY",
+          "report_count": 391
+        },
+        {
+          "reaction": "DIZZINESS",
+          "report_count": 380
+        }
+      ],
+      "error": null
+    }
+  },
+  {
+    "drug_name": "pembrolizumab",
+    "generated_at": "2026-12-30T09:56:53.489279+00:00",
+    "assessment": {
+      "regulatory_maturity": "fda_approved",
+      "clinical_momentum": "high",
+      "safety_risk_level": "elevated",
+      "risk_flags": [
+        "1 total FDA enforcement recall record(s) matched.",
+        "High FAERS serious report volume (95,557 serious reports; 88% of matched reports)."
+      ],
+      "nearest_catalyst": {
+        "nct_id": "NCT07381634",
+        "primary_completion_date": "2026-12-20",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "RECRUITING",
+        "lead_sponsor": "First Affiliated Hospital of Wenzhou Medical University",
+        "enrollment": 134,
+        "brief_title": "The Safety and Efficacy of Ondansetron in Reducing Immune Checkpoint Inhibitor-Related Toxicities",
+        "url": "https://clinicaltrials.gov/study/NCT07381634"
+      },
+      "executive_summary": "pembrolizumab: regulatory_maturity=fda_approved (2 Drugs@FDA apps), 731 matching ClinicalTrials.gov studies (momentum=high), 1 FDA recall(s), 108,964 FAERS reports (88% serious). Nearest primary completion catalyst: NCT07381634 (2026-12-20). Top FAERS reactions: MALIGNANT NEOPLASM PROGRESSION, DEATH, DIARRHOEA."
+    },
+    "clinical_trials": {
+      "source": "ClinicalTrials.gov API v2",
+      "total_matching_studies": 731,
+      "returned_count": 10,
+      "phase_distribution": {
+        "PHASE1": 3,
+        "PHASE2": 3,
+        "PHASE3": 5
+      },
+      "upcoming_catalysts": [
+        {
+          "nct_id": "NCT07381634",
+          "primary_completion_date": "2026-12-20",
+          "phases": [
+            "PHASE2"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "First Affiliated Hospital of Wenzhou Medical University",
+          "enrollment": 134,
+          "brief_title": "The Safety and Efficacy of Ondansetron in Reducing Immune Checkpoint Inhibitor-Related Toxicities",
+          "url": "https://clinicaltrials.gov/study/NCT07381634"
+        },
+        {
+          "nct_id": "NCT06439836",
+          "primary_completion_date": "2027-06-01",
+          "phases": [
+            "PHASE1"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "National Cancer Institute (NCI)",
+          "enrollment": 27,
+          "brief_title": "Pembrolizumab Plus CA-4948 for the Treatment of Patients With Progressive Metastatic Urothelial Cancer Despite Prior Immunotherapy",
+          "url": "https://clinicaltrials.gov/study/NCT06439836"
+        },
+        {
+          "nct_id": "NCT07061964",
+          "primary_completion_date": "2027-07-31",
+          "phases": [
+            "PHASE2"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "National Cancer Institute (NCI)",
+          "enrollment": 111,
+          "brief_title": "Combining Immunotherapy and Radiation Therapy to Help Patients Avoid Bladder Removal After Treatment Shrinks Muscle Invasive Bladder Cancer, BRIGHT Trial",
+          "url": "https://clinicaltrials.gov/study/NCT07061964"
+        },
+        {
+          "nct_id": "NCT05727904",
+          "primary_completion_date": "2028-03-01",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Iovance Biotherapeutics, Inc.",
+          "enrollment": 670,
+          "brief_title": "Study to Investigate Lifileucel Regimen Plus Pembrolizumab Compared With Pembrolizumab Alone in Participants With Untreated Advanced Melanoma.",
+          "url": "https://clinicaltrials.gov/study/NCT05727904"
+        },
+        {
+          "nct_id": "NCT07090499",
+          "primary_completion_date": "2028-07-08",
+          "phases": [
+            "PHASE1"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Pfizer",
+          "enrollment": 540,
+          "brief_title": "A Study to Learn About the Study Medicine Called PF-08046876 in People With Advanced Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT07090499"
+        },
+        {
+          "nct_id": "NCT05669352",
+          "primary_completion_date": "2028-11",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Mayo Clinic",
+          "enrollment": 23,
+          "brief_title": "CA-4948 in Combination With Pembrolizumab and Stereotactic Radiosurgery to Improve Treatment of Melanoma Brain Metastases",
+          "url": "https://clinicaltrials.gov/study/NCT05669352"
+        },
+        {
+          "nct_id": "NCT04267848",
+          "primary_completion_date": "2030-01-31",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "National Cancer Institute (NCI)",
+          "enrollment": 1210,
+          "brief_title": "Testing the Addition of a Type of Drug Called Immunotherapy to the Usual Chemotherapy Treatment for Non-small Cell Lung Cancer, an ALCHEMIST Treatment Trial (Chemo-IO [ACCIO])",
+          "url": "https://clinicaltrials.gov/study/NCT04267848"
+        },
+        {
+          "nct_id": "NCT07829783",
+          "primary_completion_date": "2031-11-17",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Merck Sharp & Dohme LLC",
+          "enrollment": 400,
+          "brief_title": "A Clinical Trial of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) and Pembrolizumab (MK-3475A) in Participants With Bladder Cancer (MK-2870-055)",
+          "url": "https://clinicaltrials.gov/study/NCT07829783"
+        },
+        {
+          "nct_id": "NCT06422806",
+          "primary_completion_date": "2032-04-18",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "National Cancer Institute (NCI)",
+          "enrollment": 365,
+          "brief_title": "Measuring if Immunotherapy Plus Chemotherapy is Better Than Chemotherapy Alone for Patients With Aggressive Poorly Differentiated Sarcomas",
+          "url": "https://clinicaltrials.gov/study/NCT06422806"
+        },
+        {
+          "nct_id": "NCT06589804",
+          "primary_completion_date": "2032-12-25",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "National Cancer Institute (NCI)",
+          "enrollment": 158,
+          "brief_title": "Testing the Addition of Anti-Cancer Drug, Cetuximab, to Standard of Care Treatment (Pembrolizumab) for Returning or Spreading Head and Neck Cancer After Previous Treatment",
+          "url": "https://clinicaltrials.gov/study/NCT06589804"
+        }
+      ],
+      "studies": [
+        {
+          "nct_id": "NCT06439836",
+          "url": "https://clinicaltrials.gov/study/NCT06439836",
+          "brief_title": "Pembrolizumab Plus CA-4948 for the Treatment of Patients With Progressive Metastatic Urothelial Cancer Despite Prior Immunotherapy",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 27,
+          "lead_sponsor": "National Cancer Institute (NCI)",
+          "lead_sponsor_class": "NIH",
+          "conditions": [
+            "Metastatic Urothelial Carcinoma",
+            "Unresectable Urothelial Carcinoma"
+          ],
+          "interventions": [
+            {
+              "name": "Biopsy Procedure",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Biospecimen Collection",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Computed Tomography",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Emavusertib",
+              "type": "BIOLOGICAL"
+            },
+            {
+              "name": "Magnetic Resonance Imaging",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Pembrolizumab",
+              "type": "BIOLOGICAL"
+            }
+          ],
+          "start_date": "2025-05-05",
+          "primary_completion_date": "2027-06-01",
+          "completion_date": "2027-06-01",
+          "last_update_post_date": "2026-12-29"
+        },
+        {
+          "nct_id": "NCT07061964",
+          "url": "https://clinicaltrials.gov/study/NCT07061964",
+          "brief_title": "Combining Immunotherapy and Radiation Therapy to Help Patients Avoid Bladder Removal After Treatment Shrinks Muscle Invasive Bladder Cancer, BRIGHT Trial",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 111,
+          "lead_sponsor": "National Cancer Institute (NCI)",
+          "lead_sponsor_class": "NIH",
+          "conditions": [
+            "Muscle Invasive Bladder Urothelial Carcinoma",
+            "Stage II Bladder Cancer AJCC v8",
+            "Stage IIIA Bladder Cancer AJCC v8"
+          ],
+          "interventions": [
+            {
+              "name": "Biospecimen Collection",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Computed Tomography",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Cystoscopy",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Magnetic Resonance Imaging",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Pembrolizumab",
+              "type": "BIOLOGICAL"
+            },
+            {
+              "name": "Photon Beam Radiation Therapy",
+              "type": "RADIATION"
+            }
+          ],
+          "start_date": "2025-11-25",
+          "primary_completion_date": "2027-07-31",
+          "completion_date": "2027-07-31",
+          "last_update_post_date": "2026-12-29"
+        },
+        {
+          "nct_id": "NCT06589804",
+          "url": "https://clinicaltrials.gov/study/NCT06589804",
+          "brief_title": "Testing the Addition of Anti-Cancer Drug, Cetuximab, to Standard of Care Treatment (Pembrolizumab) for Returning or Spreading Head and Neck Cancer After Previous Treatment",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 158,
+          "lead_sponsor": "National Cancer Institute (NCI)",
+          "lead_sponsor_class": "NIH",
+          "conditions": [
+            "Metastatic Head and Neck Squamous Cell Carcinoma",
+            "Metastatic Hypopharyngeal Squamous Cell Carcinoma",
+            "Metastatic Laryngeal Squamous Cell Carcinoma",
+            "Metastatic Oral Cavity Squamous Cell Carcinoma",
+            "Metastatic Oropharyngeal Squamous Cell Carcinoma",
+            "Recurrent Head and Neck Squamous Cell Carcinoma"
+          ],
+          "interventions": [
+            {
+              "name": "Biospecimen Collection",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Cetuximab",
+              "type": "BIOLOGICAL"
+            },
+            {
+              "name": "Computed Tomography",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Magnetic Resonance Imaging",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Pembrolizumab",
+              "type": "BIOLOGICAL"
+            },
+            {
+              "name": "Positron Emission Tomography",
+              "type": "PROCEDURE"
+            }
+          ],
+          "start_date": "2025-03-27",
+          "primary_completion_date": "2032-12-25",
+          "completion_date": "2032-12-25",
+          "last_update_post_date": "2026-12-29"
+        },
+        {
+          "nct_id": "NCT07381634",
+          "url": "https://clinicaltrials.gov/study/NCT07381634",
+          "brief_title": "The Safety and Efficacy of Ondansetron in Reducing Immune Checkpoint Inhibitor-Related Toxicities",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 134,
+          "lead_sponsor": "First Affiliated Hospital of Wenzhou Medical University",
+          "lead_sponsor_class": "OTHER",
+          "conditions": [
+            "Hepatocellular Carcinoma (HCC)",
+            "IrAE"
+          ],
+          "interventions": [
+            {
+              "name": "ondansetron",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-04-30",
+          "primary_completion_date": "2026-12-20",
+          "completion_date": "2027-06-20",
+          "last_update_post_date": "2026-12-29"
+        },
+        {
+          "nct_id": "NCT04267848",
+          "url": "https://clinicaltrials.gov/study/NCT04267848",
+          "brief_title": "Testing the Addition of a Type of Drug Called Immunotherapy to the Usual Chemotherapy Treatment for Non-small Cell Lung Cancer, an ALCHEMIST Treatment Trial (Chemo-IO [ACCIO])",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 1210,
+          "lead_sponsor": "National Cancer Institute (NCI)",
+          "lead_sponsor_class": "NIH",
+          "conditions": [
+            "Lung Non-Small Cell Carcinoma",
+            "Lung Non-Small Cell Squamous Carcinoma",
+            "Lung Non-Squamous Non-Small Cell Carcinoma",
+            "Stage II Lung Cancer AJCC v8",
+            "Stage IIIA Lung Cancer AJCC v8",
+            "Stage IIIB Lung Cancer AJCC v8"
+          ],
+          "interventions": [
+            {
+              "name": "Biospecimen Collection",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Carboplatin",
+              "type": "DRUG"
+            },
+            {
+              "name": "Cisplatin",
+              "type": "DRUG"
+            },
+            {
+              "name": "Computed Tomography",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Echocardiography Test",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Gemcitabine Hydrochloride",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2020-06-16",
+          "primary_completion_date": "2030-01-31",
+          "completion_date": "2030-01-31",
+          "last_update_post_date": "2026-12-29"
+        },
+        {
+          "nct_id": "NCT07090499",
+          "url": "https://clinicaltrials.gov/study/NCT07090499",
+          "brief_title": "A Study to Learn About the Study Medicine Called PF-08046876 in People With Advanced Solid Tumors",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 540,
+          "lead_sponsor": "Pfizer",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Advanced/Metastatic Solid Tumors",
+            "Bladder Cancer",
+            "Urothelial Carcinoma",
+            "Advanced Non-Small Cell Lung Cancer",
+            "Carcinoma, Non Small Cell Lung",
+            "Carcinoma, Squamous Cell of Head and Neck"
+          ],
+          "interventions": [
+            {
+              "name": "PF-08046876",
+              "type": "DRUG"
+            },
+            {
+              "name": "Pembrolizumab",
+              "type": "COMBINATION_PRODUCT"
+            },
+            {
+              "name": "Cisplatin",
+              "type": "COMBINATION_PRODUCT"
+            },
+            {
+              "name": "Carboplatin",
+              "type": "COMBINATION_PRODUCT"
+            }
+          ],
+          "start_date": "2025-08-20",
+          "primary_completion_date": "2028-07-08",
+          "completion_date": "2029-07-08",
+          "last_update_post_date": "2026-12-29"
+        },
+        {
+          "nct_id": "NCT05669352",
+          "url": "https://clinicaltrials.gov/study/NCT05669352",
+          "brief_title": "CA-4948 in Combination With Pembrolizumab and Stereotactic Radiosurgery to Improve Treatment of Melanoma Brain Metastases",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 23,
+          "lead_sponsor": "Mayo Clinic",
+          "lead_sponsor_class": "OTHER",
+          "conditions": [
+            "Metastatic Malignant Neoplasm in the Brain",
+            "Metastatic Melanoma"
+          ],
+          "interventions": [
+            {
+              "name": "Emavusertib",
+              "type": "DRUG"
+            },
+            {
+              "name": "Pembrolizumab",
+              "type": "DRUG"
+            },
+            {
+              "name": "Stereotactic Radiosurgery",
+              "type": "RADIATION"
+            },
+            {
+              "name": "Magnetic Resonance Imaging",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Computed Tomography",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Biospecimen Collection",
+              "type": "PROCEDURE"
+            }
+          ],
+          "start_date": "2026-11-30",
+          "primary_completion_date": "2028-11",
+          "completion_date": "2028-11",
+          "last_update_post_date": "2026-12-29"
+        },
+        {
+          "nct_id": "NCT05727904",
+          "url": "https://clinicaltrials.gov/study/NCT05727904",
+          "brief_title": "Study to Investigate Lifileucel Regimen Plus Pembrolizumab Compared With Pembrolizumab Alone in Participants With Untreated Advanced Melanoma.",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 670,
+          "lead_sponsor": "Iovance Biotherapeutics, Inc.",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Metastatic Melanoma",
+            "Unresectable Melanoma",
+            "Melanoma"
+          ],
+          "interventions": [
+            {
+              "name": "Lifileucel plus Pembrolizumab",
+              "type": "BIOLOGICAL"
+            },
+            {
+              "name": "Pembrolizumab with Optional Crossover Period",
+              "type": "BIOLOGICAL"
+            }
+          ],
+          "start_date": "2023-03-30",
+          "primary_completion_date": "2028-03-01",
+          "completion_date": "2030-03-01",
+          "last_update_post_date": "2026-12-29"
+        },
+        {
+          "nct_id": "NCT06422806",
+          "url": "https://clinicaltrials.gov/study/NCT06422806",
+          "brief_title": "Measuring if Immunotherapy Plus Chemotherapy is Better Than Chemotherapy Alone for Patients With Aggressive Poorly Differentiated Sarcomas",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 365,
+          "lead_sponsor": "National Cancer Institute (NCI)",
+          "lead_sponsor_class": "NIH",
+          "conditions": [
+            "Metastatic Dedifferentiated Liposarcoma",
+            "Metastatic Undifferentiated Pleomorphic Sarcoma",
+            "Stage III Soft Tissue Sarcoma of the Trunk and Extremities AJCC v8",
+            "Stage IV Soft Tissue Sarcoma of the Trunk and Extremities AJCC v8",
+            "Unresectable Dedifferentiated Liposarcoma",
+            "Unresectable Undifferentiated Pleomorphic Sarcoma"
+          ],
+          "interventions": [
+            {
+              "name": "Biospecimen Collection",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Diagnostic Imaging Testing",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Doxorubicin",
+              "type": "DRUG"
+            },
+            {
+              "name": "Echocardiography Test",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Multigated Acquisition Scan",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Pembrolizumab",
+              "type": "BIOLOGICAL"
+            }
+          ],
+          "start_date": "2024-09-11",
+          "primary_completion_date": "2032-04-18",
+          "completion_date": "2032-04-18",
+          "last_update_post_date": "2026-12-29"
+        },
+        {
+          "nct_id": "NCT07829783",
+          "url": "https://clinicaltrials.gov/study/NCT07829783",
+          "brief_title": "A Clinical Trial of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) and Pembrolizumab (MK-3475A) in Participants With Bladder Cancer (MK-2870-055)",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 400,
+          "lead_sponsor": "Merck Sharp & Dohme LLC",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Bladder Cancer"
+          ],
+          "interventions": [
+            {
+              "name": "Sac-TMT",
+              "type": "BIOLOGICAL"
+            },
+            {
+              "name": "Pembrolizumab and Berahyaluronidase alfa",
+              "type": "BIOLOGICAL"
+            },
+            {
+              "name": "Cisplatin",
+              "type": "DRUG"
+            },
+            {
+              "name": "5-FU",
+              "type": "DRUG"
+            },
+            {
+              "name": "MMC",
+              "type": "DRUG"
+            },
+            {
+              "name": "Capecitabine",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-10-23",
+          "primary_completion_date": "2031-11-17",
+          "completion_date": "2036-09-25",
+          "last_update_post_date": "2026-12-28"
+        }
+      ],
+      "error": null
+    },
+    "fda_approvals": {
+      "source": "openFDA Drugs@FDA",
+      "total_applications": 2,
+      "applications": [
+        {
+          "application_number": "BLA761467",
+          "sponsor_name": "MERCK SHARP DOHME",
+          "brand_names": [
+            "KEYTRUDA QLEX"
+          ],
+          "generic_names": [
+            "PEMBROLIZUMAB AND BERAHYALURONIDASE ALFA-PMPH"
+          ],
+          "routes": [
+            "SUBCUTANEOUS"
+          ],
+          "original_approval_date": "20250919",
+          "product_count": 2,
+          "sample_products": [
+            {
+              "brand_name": "KEYTRUDA QLEX",
+              "dosage_form": "INJECTABLE",
+              "marketing_status": "Prescription"
+            },
+            {
+              "brand_name": "KEYTRUDA QLEX",
+              "dosage_form": "INJECTABLE",
+              "marketing_status": "Prescription"
+            }
+          ]
+        },
+        {
+          "application_number": "BLA125514",
+          "sponsor_name": "MERCK SHARP DOHME",
+          "brand_names": [
+            "KEYTRUDA"
+          ],
+          "generic_names": [
+            "PEMBROLIZUMAB"
+          ],
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "original_approval_date": "20140904",
+          "product_count": 1,
+          "sample_products": [
+            {
+              "brand_name": "KEYTRUDA",
+              "dosage_form": "SOLUTION",
+              "marketing_status": "Prescription"
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    "fda_recalls": {
+      "source": "openFDA Drug Enforcement",
+      "total_recalls": 1,
+      "class_counts": {
+        "Class I": 0,
+        "Class II": 1,
+        "Class III": 0
+      },
+      "recalls": [
+        {
+          "recall_number": "D-1801-2019",
+          "classification": "Class II",
+          "status": "Terminated",
+          "report_date": "20190821",
+          "recalling_firm": "Infusion Options, Inc.",
+          "voluntary_mandated": "Voluntary: Firm initiated",
+          "reason_for_recall": "Lack of Assurance of Sterility",
+          "product_description": "PEMBROLIZUMAB 200 MG / 100 ML NS IVPB, Rx Only, Infusion Options, Inc. 5924 13the Ave, Brooklyn, NY 11219-4934, 718-283-7233",
+          "distribution_pattern": "NY only"
+        }
+      ],
+      "error": null
+    },
+    "faers_pharmacovigilance": {
+      "source": "openFDA FAERS",
+      "total_reports": 108964,
+      "serious_reports": 95557,
+      "non_serious_reports": 13407,
+      "serious_ratio": 0.877,
+      "top_adverse_reactions": [
+        {
+          "reaction": "MALIGNANT NEOPLASM PROGRESSION",
+          "report_count": 12390
+        },
+        {
+          "reaction": "DEATH",
+          "report_count": 6052
+        },
+        {
+          "reaction": "DIARRHOEA",
+          "report_count": 5941
+        },
+        {
+          "reaction": "FATIGUE",
+          "report_count": 5258
+        },
+        {
+          "reaction": "OFF LABEL USE",
+          "report_count": 4869
+        },
+        {
+          "reaction": "PYREXIA",
+          "report_count": 4038
+        },
+        {
+          "reaction": "RASH",
+          "report_count": 3895
+        },
+        {
+          "reaction": "NAUSEA",
+          "report_count": 3699
+        },
+        {
+          "reaction": "PRODUCT USE IN UNAPPROVED INDICATION",
+          "report_count": 3594
+        },
+        {
+          "reaction": "DECREASED APPETITE",
+          "report_count": 3412
+        }
+      ],
+      "error": null
+    }
+  },
+  {
+    "drug_name": "metformin",
+    "generated_at": "2026-12-30T09:56:54.264862+00:00",
+    "assessment": {
+      "regulatory_maturity": "fda_approved",
+      "clinical_momentum": "high",
+      "safety_risk_level": "elevated",
+      "risk_flags": [
+        "91 total FDA enforcement recall record(s) matched.",
+        "High FAERS serious report volume (316,546 serious reports; 68% of matched reports)."
+      ],
+      "nearest_catalyst": {
+        "nct_id": "NCT07939594",
+        "primary_completion_date": "2027-04-05",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "RECRUITING",
+        "lead_sponsor": "ViiV Healthcare",
+        "enrollment": 75,
+        "brief_title": "An Evaluation of the Potential for VH4011499 Drug-drug-interactions",
+        "url": "https://clinicaltrials.gov/study/NCT07939594"
+      },
+      "executive_summary": "metformin: regulatory_maturity=fda_approved (220 Drugs@FDA apps), 172 matching ClinicalTrials.gov studies (momentum=high), 91 FDA recall(s), 469,071 FAERS reports (68% serious). Nearest primary completion catalyst: NCT07939594 (2027-04-05). Top FAERS reactions: NAUSEA, DIARRHOEA, BLOOD GLUCOSE INCREASED."
+    },
+    "clinical_trials": {
+      "source": "ClinicalTrials.gov API v2",
+      "total_matching_studies": 172,
+      "returned_count": 10,
+      "phase_distribution": {
+        "PHASE1": 3,
+        "PHASE2": 4,
+        "PHASE4": 1,
+        "NA": 1,
+        "PHASE3": 2
+      },
+      "upcoming_catalysts": [
+        {
+          "nct_id": "NCT07939594",
+          "primary_completion_date": "2027-04-05",
+          "phases": [
+            "PHASE1"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "ViiV Healthcare",
+          "enrollment": 75,
+          "brief_title": "An Evaluation of the Potential for VH4011499 Drug-drug-interactions",
+          "url": "https://clinicaltrials.gov/study/NCT07939594"
+        },
+        {
+          "nct_id": "NCT07339722",
+          "primary_completion_date": "2027-06",
+          "phases": [
+            "PHASE1"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Eli Lilly and Company",
+          "enrollment": 209,
+          "brief_title": "A Study of LY4515100 in Healthy Participants",
+          "url": "https://clinicaltrials.gov/study/NCT07339722"
+        },
+        {
+          "nct_id": "NCT06528405",
+          "primary_completion_date": "2027-07",
+          "phases": [
+            "PHASE2"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "National Taiwan University Hospital",
+          "enrollment": 264,
+          "brief_title": "The Efficacy and Safety of Sodium-glucose Cotransporter 2 Inhibitors in Patients With Acute Kidney Disease",
+          "url": "https://clinicaltrials.gov/study/NCT06528405"
+        },
+        {
+          "nct_id": "NCT07309094",
+          "primary_completion_date": "2027-07-31",
+          "phases": [],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Cardenal Herrera University",
+          "enrollment": 250,
+          "brief_title": "Clinical, Morphometric and Biochemical Effects on Adiposopathy Associated With the Use of SGLT2i and GLP-1RA in CKD",
+          "url": "https://clinicaltrials.gov/study/NCT07309094"
+        },
+        {
+          "nct_id": "NCT07796477",
+          "primary_completion_date": "2027-09-23",
+          "phases": [
+            "PHASE2"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "CSPC Ouyi Pharmaceutical Co., Ltd.",
+          "enrollment": 240,
+          "brief_title": "A Study of SYH2069 Injection in Participants With T2DM Not Controlled With Diet/Exercise Alone or Metformin",
+          "url": "https://clinicaltrials.gov/study/NCT07796477"
+        },
+        {
+          "nct_id": "NCT07229534",
+          "primary_completion_date": "2027-11",
+          "phases": [
+            "PHASE4"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Dong-A ST Co., Ltd.",
+          "enrollment": 238,
+          "brief_title": "Clinical Trial to Evaluate the Efficacy and Safety of DA-5218 in Patients With Type 2 Diabetes",
+          "url": "https://clinicaltrials.gov/study/NCT07229534"
+        },
+        {
+          "nct_id": "NCT07226453",
+          "primary_completion_date": "2028-04-30",
+          "phases": [
+            "PHASE2"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "University of California, San Francisco",
+          "enrollment": 30,
+          "brief_title": "Target Validation and Efficacy of Metformin in Patients With Posterior Fossa Group A (PFA) Ependymoma",
+          "url": "https://clinicaltrials.gov/study/NCT07226453"
+        },
+        {
+          "nct_id": "NCT07931599",
+          "primary_completion_date": "2028-07-24",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Novo Nordisk A/S",
+          "enrollment": 1060,
+          "brief_title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both",
+          "url": "https://clinicaltrials.gov/study/NCT07931599"
+        },
+        {
+          "nct_id": "NCT07931547",
+          "primary_completion_date": "2028-07-31",
+          "phases": [
+            "PHASE3"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Novo Nordisk A/S",
+          "enrollment": 450,
+          "brief_title": "A Research Study Investigating How Well Zenagamtide Lowers Blood Sugar and Body Weight Compared to Placebo in People With Type 2 Diabetes and Chronic Kidney Disease Treated With Once Daily Basal Insulin Alone or in Combination With Metformin, SGLT2i, or Both",
+          "url": "https://clinicaltrials.gov/study/NCT07931547"
+        },
+        {
+          "nct_id": "NCT05768139",
+          "primary_completion_date": "2030-07",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "overall_status": "RECRUITING",
+          "lead_sponsor": "Eli Lilly and Company",
+          "enrollment": 956,
+          "brief_title": "First-in-Human Study of Tersolisib (STX-478) as Monotherapy and in Combination With Other Antineoplastic Agents in Participants With Advanced Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT05768139"
+        }
+      ],
+      "studies": [
+        {
+          "nct_id": "NCT07939594",
+          "url": "https://clinicaltrials.gov/study/NCT07939594",
+          "brief_title": "An Evaluation of the Potential for VH4011499 Drug-drug-interactions",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 75,
+          "lead_sponsor": "ViiV Healthcare",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "HIV Infections"
+          ],
+          "interventions": [
+            {
+              "name": "VH4011499",
+              "type": "DRUG"
+            },
+            {
+              "name": "Itraconazole",
+              "type": "DRUG"
+            },
+            {
+              "name": "Efavirenz",
+              "type": "DRUG"
+            },
+            {
+              "name": "Carbamazepine",
+              "type": "DRUG"
+            },
+            {
+              "name": "Metformin",
+              "type": "DRUG"
+            },
+            {
+              "name": "Digoxin",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-12-03",
+          "primary_completion_date": "2027-04-05",
+          "completion_date": "2027-04-05",
+          "last_update_post_date": "2026-12-28"
+        },
+        {
+          "nct_id": "NCT05768139",
+          "url": "https://clinicaltrials.gov/study/NCT05768139",
+          "brief_title": "First-in-Human Study of Tersolisib (STX-478) as Monotherapy and in Combination With Other Antineoplastic Agents in Participants With Advanced Solid Tumors",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 956,
+          "lead_sponsor": "Eli Lilly and Company",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Breast Cancer",
+            "Solid Tumors, Adult"
+          ],
+          "interventions": [
+            {
+              "name": "STX-478",
+              "type": "DRUG"
+            },
+            {
+              "name": "Fulvestrant",
+              "type": "DRUG"
+            },
+            {
+              "name": "Ribociclib",
+              "type": "DRUG"
+            },
+            {
+              "name": "Palbociclib",
+              "type": "DRUG"
+            },
+            {
+              "name": "Letrozole",
+              "type": "DRUG"
+            },
+            {
+              "name": "Anastrozole",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2023-04-17",
+          "primary_completion_date": "2030-07",
+          "completion_date": "2030-07",
+          "last_update_post_date": "2026-12-28"
+        },
+        {
+          "nct_id": "NCT07796477",
+          "url": "https://clinicaltrials.gov/study/NCT07796477",
+          "brief_title": "A Study of SYH2069 Injection in Participants With T2DM Not Controlled With Diet/Exercise Alone or Metformin",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 240,
+          "lead_sponsor": "CSPC Ouyi Pharmaceutical Co., Ltd.",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "T2DM (Type 2 Diabetes Mellitus)"
+          ],
+          "interventions": [
+            {
+              "name": "SYH2069 Injection (group 1)",
+              "type": "DRUG"
+            },
+            {
+              "name": "SYH2069 Injection (group 2)",
+              "type": "DRUG"
+            },
+            {
+              "name": "SYH2069 Injection (group 3)",
+              "type": "DRUG"
+            },
+            {
+              "name": "SYH2069 Injection (group 4)",
+              "type": "DRUG"
+            },
+            {
+              "name": "SYH2069 Injection placebo",
+              "type": "DRUG"
+            },
+            {
+              "name": "Tirzepatide Injection 15mg",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-09-23",
+          "primary_completion_date": "2027-09-23",
+          "completion_date": "2027-10-19",
+          "last_update_post_date": "2026-12-28"
+        },
+        {
+          "nct_id": "NCT07229534",
+          "url": "https://clinicaltrials.gov/study/NCT07229534",
+          "brief_title": "Clinical Trial to Evaluate the Efficacy and Safety of DA-5218 in Patients With Type 2 Diabetes",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE4"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 238,
+          "lead_sponsor": "Dong-A ST Co., Ltd.",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Diabete Mellitus"
+          ],
+          "interventions": [
+            {
+              "name": "DA-5218",
+              "type": "DRUG"
+            },
+            {
+              "name": "DA-5218-C",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2025-12-09",
+          "primary_completion_date": "2027-11",
+          "completion_date": "2027-11",
+          "last_update_post_date": "2026-12-28"
+        },
+        {
+          "nct_id": "NCT07226453",
+          "url": "https://clinicaltrials.gov/study/NCT07226453",
+          "brief_title": "Target Validation and Efficacy of Metformin in Patients With Posterior Fossa Group A (PFA) Ependymoma",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 30,
+          "lead_sponsor": "University of California, San Francisco",
+          "lead_sponsor_class": "OTHER",
+          "conditions": [
+            "Posterior Fossa Ependymal Tumor"
+          ],
+          "interventions": [
+            {
+              "name": "Metformin",
+              "type": "DRUG"
+            },
+            {
+              "name": "Planned Surgical Resection",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Magnetic Resonance Imaging (MRI)",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "Specimen Collection",
+              "type": "PROCEDURE"
+            },
+            {
+              "name": "MR spectroscopy (MRS)",
+              "type": "PROCEDURE"
+            }
+          ],
+          "start_date": "2026-05-05",
+          "primary_completion_date": "2028-04-30",
+          "completion_date": "2030-03-31",
+          "last_update_post_date": "2026-12-22"
+        },
+        {
+          "nct_id": "NCT07309094",
+          "url": "https://clinicaltrials.gov/study/NCT07309094",
+          "brief_title": "Clinical, Morphometric and Biochemical Effects on Adiposopathy Associated With the Use of SGLT2i and GLP-1RA in CKD",
+          "overall_status": "RECRUITING",
+          "phases": [],
+          "study_type": "OBSERVATIONAL",
+          "enrollment": 250,
+          "lead_sponsor": "Cardenal Herrera University",
+          "lead_sponsor_class": "OTHER",
+          "conditions": [
+            "Chronic Kidney Disease stage3",
+            "Chronic Kidney Disease stage4",
+            "Chronic Kidney Disease Stage 1",
+            "Chronic Kidney Disease Stage 2",
+            "Obesity",
+            "Diabetes Mellitus, Type 2"
+          ],
+          "interventions": [
+            {
+              "name": "GLP-1 receptor agonist",
+              "type": "DRUG"
+            },
+            {
+              "name": "SGLT2 inhibitor",
+              "type": "DRUG"
+            },
+            {
+              "name": "Tirzepatide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Other drugs",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2023-09-15",
+          "primary_completion_date": "2027-07-31",
+          "completion_date": "2028-12-31",
+          "last_update_post_date": "2026-12-21"
+        },
+        {
+          "nct_id": "NCT07339722",
+          "url": "https://clinicaltrials.gov/study/NCT07339722",
+          "brief_title": "A Study of LY4515100 in Healthy Participants",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 209,
+          "lead_sponsor": "Eli Lilly and Company",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Healthy"
+          ],
+          "interventions": [
+            {
+              "name": "LY4515100 via SAD",
+              "type": "DRUG"
+            },
+            {
+              "name": "LY4515100 via MAD",
+              "type": "DRUG"
+            },
+            {
+              "name": "LY4515100",
+              "type": "DRUG"
+            },
+            {
+              "name": "Itraconazole",
+              "type": "DRUG"
+            },
+            {
+              "name": "Caffeine",
+              "type": "DRUG"
+            },
+            {
+              "name": "Digoxin",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-01-15",
+          "primary_completion_date": "2027-06",
+          "completion_date": "2027-06",
+          "last_update_post_date": "2026-12-18"
+        },
+        {
+          "nct_id": "NCT07931599",
+          "url": "https://clinicaltrials.gov/study/NCT07931599",
+          "brief_title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 1060,
+          "lead_sponsor": "Novo Nordisk A/S",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Diabetes Mellitus, Type 2"
+          ],
+          "interventions": [
+            {
+              "name": "Zenagamtide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Semaglutide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Placebo zenagamtide",
+              "type": "DRUG"
+            },
+            {
+              "name": "Placebo semaglutide",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-11-10",
+          "primary_completion_date": "2028-07-24",
+          "completion_date": "2028-08-28",
+          "last_update_post_date": "2026-12-15"
+        },
+        {
+          "nct_id": "NCT07931547",
+          "url": "https://clinicaltrials.gov/study/NCT07931547",
+          "brief_title": "A Research Study Investigating How Well Zenagamtide Lowers Blood Sugar and Body Weight Compared to Placebo in People With Type 2 Diabetes and Chronic Kidney Disease Treated With Once Daily Basal Insulin Alone or in Combination With Metformin, SGLT2i, or Both",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 450,
+          "lead_sponsor": "Novo Nordisk A/S",
+          "lead_sponsor_class": "INDUSTRY",
+          "conditions": [
+            "Type 2 Diabetes",
+            "Chronic Kidney Disease"
+          ],
+          "interventions": [
+            {
+              "name": "Placebo",
+              "type": "OTHER"
+            },
+            {
+              "name": "Zenagamtide",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2026-11-10",
+          "primary_completion_date": "2028-07-31",
+          "completion_date": "2028-09-25",
+          "last_update_post_date": "2026-12-14"
+        },
+        {
+          "nct_id": "NCT06528405",
+          "url": "https://clinicaltrials.gov/study/NCT06528405",
+          "brief_title": "The Efficacy and Safety of Sodium-glucose Cotransporter 2 Inhibitors in Patients With Acute Kidney Disease",
+          "overall_status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "study_type": "INTERVENTIONAL",
+          "enrollment": 264,
+          "lead_sponsor": "National Taiwan University Hospital",
+          "lead_sponsor_class": "OTHER",
+          "conditions": [
+            "Acute Kidney Injury"
+          ],
+          "interventions": [
+            {
+              "name": "dapagliflozin",
+              "type": "DRUG"
+            },
+            {
+              "name": "Other anti-diabetic drug or no anti-diabetic drug",
+              "type": "OTHER"
+            },
+            {
+              "name": "empagliflozin",
+              "type": "DRUG"
+            },
+            {
+              "name": "canagliflozin",
+              "type": "DRUG"
+            }
+          ],
+          "start_date": "2024-11-21",
+          "primary_completion_date": "2027-07",
+          "completion_date": "2027-12",
+          "last_update_post_date": "2026-12-14"
+        }
+      ],
+      "error": null
+    },
+    "fda_approvals": {
+      "source": "openFDA Drugs@FDA",
+      "total_applications": 220,
+      "applications": [
+        {
+          "application_number": "ANDA200624",
+          "sponsor_name": "LUPIN",
+          "brand_names": [],
+          "generic_names": [],
+          "routes": [],
+          "original_approval_date": "20150715",
+          "product_count": 2,
+          "sample_products": [
+            {
+              "brand_name": "REPAGLINIDE AND METFORMIN HYDROCHLORIDE",
+              "dosage_form": "TABLET",
+              "marketing_status": "Discontinued"
+            },
+            {
+              "brand_name": "REPAGLINIDE AND METFORMIN HYDROCHLORIDE",
+              "dosage_form": "TABLET",
+              "marketing_status": "Discontinued"
+            }
+          ]
+        },
+        {
+          "application_number": "ANDA076038",
+          "sponsor_name": "SUN PHARM INDUSTRIES",
+          "brand_names": [],
+          "generic_names": [],
+          "routes": [],
+          "original_approval_date": "20020221",
+          "product_count": 3,
+          "sample_products": [
+            {
+              "brand_name": "METFORMIN HYDROCHLORIDE",
+              "dosage_form": "TABLET",
+              "marketing_status": "Discontinued"
+            },
+            {
+              "brand_name": "METFORMIN HYDROCHLORIDE",
+              "dosage_form": "TABLET",
+              "marketing_status": "Discontinued"
+            },
+            {
+              "brand_name": "METFORMIN HYDROCHLORIDE",
+              "dosage_form": "TABLET",
+              "marketing_status": "Discontinued"
+            }
+          ]
+        },
+        {
+          "application_number": "ANDA208535",
+          "sponsor_name": "ZYDUS PHARMS USA INC",
+          "brand_names": [],
+          "generic_names": [],
+          "routes": [],
+          "original_approval_date": "20260630",
+          "product_count": 1,
+          "sample_products": [
+            {
+              "brand_name": "METFORMIN HYDROCHLORIDE AND SITAGLIPTIN PHOSPHATE",
+              "dosage_form": "TABLET",
+              "marketing_status": "None (Tentative Approval)"
+            }
+          ]
+        },
+        {
+          "application_number": "ANDA077853",
+          "sponsor_name": "PROVIDENT PHARM",
+          "brand_names": [],
+          "generic_names": [],
+          "routes": [],
+          "original_approval_date": "20060728",
+          "product_count": 3,
+          "sample_products": [
+            {
+              "brand_name": "METFORMIN HYDROCHLORIDE",
+              "dosage_form": "TABLET",
+              "marketing_status": "Discontinued"
+            },
+            {
+              "brand_name": "METFORMIN HYDROCHLORIDE",
+              "dosage_form": "TABLET",
+              "marketing_status": "Discontinued"
+            },
+            {
+              "brand_name": "METFORMIN HYDROCHLORIDE",
+              "dosage_form": "TABLET",
+              "marketing_status": "Discontinued"
+            }
+          ]
+        },
+        {
+          "application_number": "NDA201281",
+          "sponsor_name": "BOEHRINGER INGELHEIM",
+          "brand_names": [
+            "JENTADUETO"
+          ],
+          "generic_names": [
+            "LINAGLIPTIN AND METFORMIN HYDROCHLORIDE"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "original_approval_date": "20120130",
+          "product_count": 3,
+          "sample_products": [
+            {
+              "brand_name": "JENTADUETO",
+              "dosage_form": "TABLET",
+              "marketing_status": "Prescription"
+            },
+            {
+              "brand_name": "JENTADUETO",
+              "dosage_form": "TABLET",
+              "marketing_status": "Prescription"
+            },
+            {
+              "brand_name": "JENTADUETO",
+              "dosage_form": "TABLET",
+              "marketing_status": "Prescription"
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    "fda_recalls": {
+      "source": "openFDA Drug Enforcement",
+      "total_recalls": 91,
+      "class_counts": {
+        "Class I": 0,
+        "Class II": 5,
+        "Class III": 0
+      },
+      "recalls": [
+        {
+          "recall_number": "D-0657-2026",
+          "classification": "Class II",
+          "status": "Ongoing",
+          "report_date": "20260708",
+          "recalling_firm": "Boehringer Ingelheim Pharmaceuticals, Inc.",
+          "voluntary_mandated": "Voluntary: Firm initiated",
+          "reason_for_recall": "CGMP Deviations: An incorrect detergent was used and the required swab sampling was not performed on a production hopper that had previously been used for a different product.",
+          "product_description": "Synjardy XR Tablets (empagliflozin and metformin hydrochloride extended-release tablets), 12.5/1000 mg, 60 Tablets per Bottle, Rx only, Distributed by: Boehringer Ingelheim Pharmaceuticals, Inc., Ridgefield, CT 06877 USA.  NDC: 00597-0300-4",
+          "distribution_pattern": "OH"
+        },
+        {
+          "recall_number": "D-0328-2025",
+          "classification": "Class II",
+          "status": "Ongoing",
+          "report_date": "20250416",
+          "recalling_firm": "Glenmark Pharmaceuticals Inc., USA",
+          "voluntary_mandated": "Voluntary: Firm initiated",
+          "reason_for_recall": "CGMP Deviations",
+          "product_description": "Metformin Hydrochloride Extended-Release Tablets 1000mg, 90-count bottle. Manufactured by: Glenmark Pharmaceuticals Limited, Pithampur, Madhya Pradesh 454775, India, Manufactured for: Glenmark Pharmaceuticals Inc. USA, Mahwah, NJ 07430. NDC",
+          "distribution_pattern": "U.S. Nationwide"
+        },
+        {
+          "recall_number": "D-0292-2025",
+          "classification": "Class II",
+          "status": "Completed",
+          "report_date": "20250402",
+          "recalling_firm": "A-S Medication Solutions LLC",
+          "voluntary_mandated": "Voluntary: Firm initiated",
+          "reason_for_recall": "Presence of Foreign Tablets/Capsules.",
+          "product_description": "METFORMIN HYDROCHLORIDE EXTENDED- RELEASE 500MG, 180 TABLETS, Packaged BY: A-S Medication Solutions, Libertyville, IL 60048 NDC 50090-1494-3.",
+          "distribution_pattern": "Nationwide in U.S."
+        },
+        {
+          "recall_number": "D-0192-2025",
+          "classification": "Class II",
+          "status": "Terminated",
+          "report_date": "20250115",
+          "recalling_firm": "Granules Pharmaceuticals Inc.",
+          "voluntary_mandated": "Voluntary: Firm initiated",
+          "reason_for_recall": "Presence of Foreign Tablets/Capsules: A Paracetamol 500 mg tablet was found in a 1000-count bottle of Metformin HCL ER Tablets USP, 500 mg.",
+          "product_description": "Metformin Hydrochloride Extended-Release Tablets, USP, 500 mg, 1000-count bottles, Rx Only, Manufactured by: Granules India Limited, Hyderabad- 500 081, India, Manufactured for: Quallent Pharmaceuticals Health LLC, Grand Cayman, Grand Cayma",
+          "distribution_pattern": "Distributor in OH."
+        },
+        {
+          "recall_number": "D-0441-2023",
+          "classification": "Class II",
+          "status": "Terminated",
+          "report_date": "20230315",
+          "recalling_firm": "Teva Pharmaceuticals USA Inc",
+          "voluntary_mandated": "Voluntary: Firm initiated",
+          "reason_for_recall": "CGMP Deviations: Detection of N-Nitrosodimethylamine (NDMA) levels in excess of the Acceptable Daily Intake Limit.",
+          "product_description": "Metformin hydrochloride Extended-Release Tablets, 1000 mg, 60-count bottle, RX only, Manufactured by: Actavis Laboratories FL, Inc., Fort Lauderdale, FL 33314 USA, Distributed by: Actavis Pharma, Inc., Parsippany, NJ 07054 USA, NDC 00591-27",
+          "distribution_pattern": "CA"
+        }
+      ],
+      "error": null
+    },
+    "faers_pharmacovigilance": {
+      "source": "openFDA FAERS",
+      "total_reports": 469071,
+      "serious_reports": 316546,
+      "non_serious_reports": 152525,
+      "serious_ratio": 0.675,
+      "top_adverse_reactions": [
+        {
+          "reaction": "NAUSEA",
+          "report_count": 32253
+        },
+        {
+          "reaction": "DIARRHOEA",
+          "report_count": 30256
+        },
+        {
+          "reaction": "BLOOD GLUCOSE INCREASED",
+          "report_count": 29336
+        },
+        {
+          "reaction": "DRUG INEFFECTIVE",
+          "report_count": 24106
+        },
+        {
+          "reaction": "FATIGUE",
+          "report_count": 22852
+        },
+        {
+          "reaction": "VOMITING",
+          "report_count": 21161
+        },
+        {
+          "reaction": "LACTIC ACIDOSIS",
+          "report_count": 21078
+        },
+        {
+          "reaction": "ACUTE KIDNEY INJURY",
+          "report_count": 19656
+        },
+        {
+          "reaction": "WEIGHT DECREASED",
+          "report_count": 18576
+        },
+        {
+          "reaction": "DYSPNOEA",
+          "report_count": 17785
+        }
+      ],
+      "error": null
+    }
+  }
+]

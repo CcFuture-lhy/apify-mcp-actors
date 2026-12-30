@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "agent-web-readiness-auditor",
+  "title": "Agentic Web & AI-Discovery Readiness Auditor (A2A, MCP, llms.txt & Security)",
+  "description": "Audit any website for 2026 AI-agent readiness: Google A2A agent.json, MCP discovery cards, llms.txt/llms-full.txt validation, 16-bot AI crawler robots.txt matrix, Schema.org JSON-LD, SPA fetcher risk, HTTP security headers, and auto-generated llms.txt & agent.json starter artifacts.",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-empty"
+  },
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

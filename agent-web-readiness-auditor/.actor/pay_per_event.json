@@ -1,0 +1,23 @@
+[
+  {
+    "apify-actor-start": {
+      "eventTitle": "Actor start",
+      "eventDescription": "Flat initialization charge per Actor run.",
+      "eventPriceUsd": 0.001
+    }
+  },
+  {
+    "domain-audit": {
+      "eventTitle": "Domain Agentic Readiness Audit",
+      "eventDescription": "Full 5-pillar audit (A2A/MCP discovery, llms.txt, 16 AI crawler rules, JSON-LD/SPA signal, security headers) for 1 domain.",
+      "eventPriceUsd": 0.005
+    }
+  },
+  {
+    "artifact-bundle": {
+      "eventTitle": "Starter llms.txt & agent.json Generation",
+      "eventDescription": "Auto-generated ready-to-deploy llms.txt and /.well-known/agent.json starter artifacts for 1 domain (only charged when generateArtifacts=true).",
+      "eventPriceUsd": 0.01
+    }
+  }
+]

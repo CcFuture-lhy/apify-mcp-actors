@@ -1,0 +1,912 @@
+[
+  {
+    "domain": "docs.anthropic.com",
+    "origin": "https://docs.anthropic.com",
+    "audited_at": "2026-12-30T09:56:01.054701+00:00",
+    "reachable": true,
+    "http_status": 200,
+    "overall_score": 69,
+    "grade": "C",
+    "pillars": {
+      "agent_protocols": {
+        "score": 0,
+        "max": 25
+      },
+      "llm_content": {
+        "score": 25,
+        "max": 25
+      },
+      "ai_crawler_policy": {
+        "score": 20,
+        "max": 20
+      },
+      "semantic_structure": {
+        "score": 11,
+        "max": 15
+      },
+      "security_posture": {
+        "score": 13,
+        "max": 15
+      }
+    },
+    "protocol_discovery": {
+      "a2a_agent_card": {
+        "url": "https://docs.anthropic.com/.well-known/agent.json",
+        "status_code": 200,
+        "present": false,
+        "preview": null
+      },
+      "a2a_agent_card_v2": {
+        "url": "https://docs.anthropic.com/.well-known/agent-card.json",
+        "status_code": 200,
+        "present": false,
+        "preview": null
+      },
+      "mcp_server_card": {
+        "url": "https://docs.anthropic.com/.well-known/mcp.json",
+        "status_code": 200,
+        "present": false,
+        "preview": null
+      },
+      "mcp_well_known_card": {
+        "url": "https://docs.anthropic.com/.well-known/mcp/server-card.json",
+        "status_code": 200,
+        "present": false,
+        "preview": null
+      },
+      "ai_plugin_manifest": {
+        "url": "https://docs.anthropic.com/.well-known/ai-plugin.json",
+        "status_code": 200,
+        "present": false,
+        "preview": null
+      },
+      "security_txt": {
+        "url": "https://docs.anthropic.com/.well-known/security.txt",
+        "status_code": 200,
+        "present": false,
+        "preview": null
+      }
+    },
+    "llms_txt": {
+      "present": true,
+      "valid_spec": true,
+      "content_type": "text/plain; charset=utf-8",
+      "has_h1_title": true,
+      "has_summary_blockquote": false,
+      "h2_sections_count": 5,
+      "h2_sections_sample": [
+        "Root URL",
+        "MCP server",
+        "SDK versions",
+        "Available Languages on Website",
+        "English"
+      ],
+      "markdown_links_count": 1353,
+      "byte_length": 162593,
+      "estimated_tokens": 11070,
+      "url": "https://docs.anthropic.com/llms.txt"
+    },
+    "llms_full_txt": {
+      "url": "https://docs.anthropic.com/llms-full.txt",
+      "present": true,
+      "status_code": 200,
+      "byte_length": 350561
+    },
+    "ai_crawler_policy": {
+      "robots_txt_present": true,
+      "url": "https://docs.anthropic.com/robots.txt",
+      "policy_tier": "open_to_ai",
+      "allowed_bots_count": 16,
+      "blocked_bots_count": 0,
+      "search_bots_allowed": 7,
+      "search_bots_total": 7,
+      "training_bots_allowed": 9,
+      "training_bots_total": 9,
+      "declared_sitemaps": [
+        "https://platform.claude.com/sitemap.xml",
+        "https://platform.claude.com/cookbook/sitemap.xml"
+      ],
+      "crawler_matrix": {
+        "GPTBot": {
+          "vendor": "OpenAI",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "OAI-SearchBot": {
+          "vendor": "OpenAI",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "ChatGPT-User": {
+          "vendor": "OpenAI",
+          "role": "user_fetch",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "ClaudeBot": {
+          "vendor": "Anthropic",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Claude-Web": {
+          "vendor": "Anthropic",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "anthropic-ai": {
+          "vendor": "Anthropic",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "PerplexityBot": {
+          "vendor": "Perplexity",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Google-Extended": {
+          "vendor": "Google",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Googlebot": {
+          "vendor": "Google",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Applebot-Extended": {
+          "vendor": "Apple",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Meta-ExternalAgent": {
+          "vendor": "Meta",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Amazonbot": {
+          "vendor": "Amazon",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Bytespider": {
+          "vendor": "ByteDance",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "CCBot": {
+          "vendor": "CommonCrawl",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "DuckAssistBot": {
+          "vendor": "DuckDuckGo",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "cohere-ai": {
+          "vendor": "Cohere",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        }
+      }
+    },
+    "semantic_structure": {
+      "sitemap_present": true,
+      "sitemap_url": "https://docs.anthropic.com/sitemap.xml",
+      "jsonld_count": 0,
+      "jsonld_types": [],
+      "has_canonical": true,
+      "canonical_url": "https://platform.claude.com/docs/en/home",
+      "og_tags_count": 11,
+      "rss_atom_feeds": [],
+      "visible_word_count": 2277,
+      "html_bytes": 350189,
+      "js_only_spa_risk": false
+    },
+    "security_posture": {
+      "https_enforced": true,
+      "present_headers": [
+        "HSTS",
+        "CSP",
+        "X-Content-Type-Options",
+        "X-Frame-Options",
+        "Referrer-Policy"
+      ],
+      "missing_headers": [
+        "Permissions-Policy"
+      ],
+      "server_header": "cloudflare"
+    },
+    "homepage": {
+      "title": "Start building with Claude - Claude Platform Docs",
+      "meta_description": "Build with Claude models through the Messages API or Claude Managed Agents.",
+      "final_url": "https://platform.claude.com/docs/en/home"
+    },
+    "remediations": [
+      {
+        "priority": "high",
+        "pillar": "agent_protocols",
+        "action": "Publish a Google A2A Agent Card at /.well-known/agent.json so autonomous agents can discover your capabilities."
+      },
+      {
+        "priority": "medium",
+        "pillar": "agent_protocols",
+        "action": "Publish an MCP discovery card at /.well-known/mcp.json (or /.well-known/mcp/server-card.json) for IDE and agent clients."
+      },
+      {
+        "priority": "low",
+        "pillar": "agent_protocols",
+        "action": "Add /.well-known/security.txt (RFC 9116) to strengthen domain trust signals."
+      },
+      {
+        "priority": "medium",
+        "pillar": "semantic_structure",
+        "action": "Embed Schema.org JSON-LD (Organization, SoftwareApplication, FAQPage, or Product) in your HTML <head>."
+      }
+    ],
+    "generated_artifacts": {
+      "llms_txt_draft": "# Start building with Claude - Claude Platform Docs\n\n> Build with Claude models through the Messages API or Claude Managed Agents.\n\n## Core Pages\n- [Homepage](https://docs.anthropic.com/): Primary entry point for docs.anthropic.com\n- [Sitemap](https://docs.anthropic.com/sitemap.xml): XML index of public URLs\n",
+      "a2a_agent_json_draft": {
+        "name": "Start building with Claude - Claude Platform Docs",
+        "description": "Build with Claude models through the Messages API or Claude Managed Agents.",
+        "url": "https://docs.anthropic.com",
+        "version": "1.0.0",
+        "documentationUrl": "https://docs.anthropic.com/llms.txt",
+        "capabilities": {
+          "streaming": false,
+          "pushNotifications": false,
+          "stateTransitionHistory": false
+        },
+        "defaultInputModes": [
+          "text/plain"
+        ],
+        "defaultOutputModes": [
+          "text/plain",
+          "application/json"
+        ],
+        "skills": [
+          {
+            "id": "public-knowledge",
+            "name": "Public Site Information",
+            "description": "Discover public pages, products, and documentation on docs.anthropic.com.",
+            "tags": [
+              "discovery",
+              "documentation",
+              "public"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "domain": "stripe.com",
+    "origin": "https://stripe.com",
+    "audited_at": "2026-12-30T09:56:01.054701+00:00",
+    "reachable": true,
+    "http_status": 200,
+    "overall_score": 68,
+    "grade": "C",
+    "pillars": {
+      "agent_protocols": {
+        "score": 4,
+        "max": 25
+      },
+      "llm_content": {
+        "score": 20,
+        "max": 25
+      },
+      "ai_crawler_policy": {
+        "score": 20,
+        "max": 20
+      },
+      "semantic_structure": {
+        "score": 11,
+        "max": 15
+      },
+      "security_posture": {
+        "score": 13,
+        "max": 15
+      }
+    },
+    "protocol_discovery": {
+      "a2a_agent_card": {
+        "url": "https://stripe.com/.well-known/agent.json",
+        "status_code": 404,
+        "present": false,
+        "preview": null
+      },
+      "a2a_agent_card_v2": {
+        "url": "https://stripe.com/.well-known/agent-card.json",
+        "status_code": 404,
+        "present": false,
+        "preview": null
+      },
+      "mcp_server_card": {
+        "url": "https://stripe.com/.well-known/mcp.json",
+        "status_code": 404,
+        "present": false,
+        "preview": null
+      },
+      "mcp_well_known_card": {
+        "url": "https://stripe.com/.well-known/mcp/server-card.json",
+        "status_code": 404,
+        "present": false,
+        "preview": null
+      },
+      "ai_plugin_manifest": {
+        "url": "https://stripe.com/.well-known/ai-plugin.json",
+        "status_code": 404,
+        "present": false,
+        "preview": null
+      },
+      "security_txt": {
+        "url": "https://stripe.com/.well-known/security.txt",
+        "status_code": 200,
+        "present": true,
+        "preview": [
+          "Contact: https://hackerone.com/stripe",
+          "Expires: 2026-12-31T23:59:00.000Z",
+          "Acknowledgments: https://hackerone.com/stripe/thanks",
+          "Preferred-Languages: en"
+        ]
+      }
+    },
+    "llms_txt": {
+      "present": true,
+      "valid_spec": true,
+      "content_type": "text/plain; charset=utf-8",
+      "has_h1_title": true,
+      "has_summary_blockquote": true,
+      "h2_sections_count": 31,
+      "h2_sections_sample": [
+        "Payments",
+        "Connect",
+        "Payment Links",
+        "Checkout",
+        "Elements",
+        "Billing",
+        "Invoicing",
+        "Tax"
+      ],
+      "markdown_links_count": 307,
+      "byte_length": 69815,
+      "estimated_tokens": 10669,
+      "url": "https://stripe.com/llms.txt"
+    },
+    "llms_full_txt": {
+      "url": "https://stripe.com/llms-full.txt",
+      "present": false,
+      "status_code": 404,
+      "byte_length": 0
+    },
+    "ai_crawler_policy": {
+      "robots_txt_present": true,
+      "url": "https://stripe.com/robots.txt",
+      "policy_tier": "open_to_ai",
+      "allowed_bots_count": 16,
+      "blocked_bots_count": 0,
+      "search_bots_allowed": 7,
+      "search_bots_total": 7,
+      "training_bots_allowed": 9,
+      "training_bots_total": 9,
+      "declared_sitemaps": [
+        "https://stripe.com/sitemap/sitemap.xml"
+      ],
+      "crawler_matrix": {
+        "GPTBot": {
+          "vendor": "OpenAI",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "OAI-SearchBot": {
+          "vendor": "OpenAI",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "ChatGPT-User": {
+          "vendor": "OpenAI",
+          "role": "user_fetch",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "ClaudeBot": {
+          "vendor": "Anthropic",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Claude-Web": {
+          "vendor": "Anthropic",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "anthropic-ai": {
+          "vendor": "Anthropic",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "PerplexityBot": {
+          "vendor": "Perplexity",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Google-Extended": {
+          "vendor": "Google",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Googlebot": {
+          "vendor": "Google",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Applebot-Extended": {
+          "vendor": "Apple",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Meta-ExternalAgent": {
+          "vendor": "Meta",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Amazonbot": {
+          "vendor": "Amazon",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Bytespider": {
+          "vendor": "ByteDance",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "CCBot": {
+          "vendor": "CommonCrawl",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "DuckAssistBot": {
+          "vendor": "DuckDuckGo",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "cohere-ai": {
+          "vendor": "Cohere",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        }
+      }
+    },
+    "semantic_structure": {
+      "sitemap_present": true,
+      "sitemap_url": "https://stripe.com/sitemap/sitemap.xml",
+      "jsonld_count": 0,
+      "jsonld_types": [],
+      "has_canonical": true,
+      "canonical_url": "https://stripe.com/",
+      "og_tags_count": 5,
+      "rss_atom_feeds": [],
+      "visible_word_count": 1048,
+      "html_bytes": 350039,
+      "js_only_spa_risk": false
+    },
+    "security_posture": {
+      "https_enforced": true,
+      "present_headers": [
+        "HSTS",
+        "CSP",
+        "X-Content-Type-Options",
+        "X-Frame-Options",
+        "Referrer-Policy"
+      ],
+      "missing_headers": [
+        "Permissions-Policy"
+      ],
+      "server_header": "nginx"
+    },
+    "homepage": {
+      "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+      "meta_description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+      "final_url": "https://stripe.com/"
+    },
+    "remediations": [
+      {
+        "priority": "high",
+        "pillar": "agent_protocols",
+        "action": "Publish a Google A2A Agent Card at /.well-known/agent.json so autonomous agents can discover your capabilities."
+      },
+      {
+        "priority": "medium",
+        "pillar": "agent_protocols",
+        "action": "Publish an MCP discovery card at /.well-known/mcp.json (or /.well-known/mcp/server-card.json) for IDE and agent clients."
+      },
+      {
+        "priority": "low",
+        "pillar": "llm_content",
+        "action": "Add /llms-full.txt for single-fetch documentation ingestion by RAG pipelines."
+      },
+      {
+        "priority": "medium",
+        "pillar": "semantic_structure",
+        "action": "Embed Schema.org JSON-LD (Organization, SoftwareApplication, FAQPage, or Product) in your HTML <head>."
+      }
+    ],
+    "generated_artifacts": {
+      "llms_txt_draft": "# Stripe | Financial Infrastructure to Grow Your Revenue\n\n> Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.\n\n## Core Pages\n- [Homepage](https://stripe.com/): Primary entry point for stripe.com\n- [Sitemap](https://stripe.com/sitemap/sitemap.xml): XML index of public URLs\n- [Pricing](https://stripe.com/pricing)\n- [See all productsExplore our full product catalog](https://stripe.com/products)\n- [Contact sales](https://stripe.com/contact/sales)\n- [Stripe for enterprises](https://stripe.com/enterprise)\n- [Read the story](https://stripe.com/customers/hertz)\n- [Read the story](https://stripe.com/customers/urbn)\n- [Read the story](https://stripe.com/customers/instacart)\n- [Read the story](https://stripe.com/customers/le-monde)\n- [View services](https://stripe.com/professional-services)\n- [View partners](https://stripe.com/partners)\n- [View plans](https://stripe.com/support-plans)\n- [Stripe for startups](https://stripe.com/startups)\n",
+      "a2a_agent_json_draft": {
+        "name": "Stripe | Financial Infrastructure to Grow Your Revenue",
+        "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+        "url": "https://stripe.com",
+        "version": "1.0.0",
+        "documentationUrl": "https://stripe.com/llms.txt",
+        "capabilities": {
+          "streaming": false,
+          "pushNotifications": false,
+          "stateTransitionHistory": false
+        },
+        "defaultInputModes": [
+          "text/plain"
+        ],
+        "defaultOutputModes": [
+          "text/plain",
+          "application/json"
+        ],
+        "skills": [
+          {
+            "id": "public-knowledge",
+            "name": "Public Site Information",
+            "description": "Discover public pages, products, and documentation on stripe.com.",
+            "tags": [
+              "discovery",
+              "documentation",
+              "public"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "domain": "apify.com",
+    "origin": "https://apify.com",
+    "audited_at": "2026-12-30T09:56:01.054701+00:00",
+    "reachable": true,
+    "http_status": 200,
+    "overall_score": 80,
+    "grade": "B",
+    "pillars": {
+      "agent_protocols": {
+        "score": 14,
+        "max": 25
+      },
+      "llm_content": {
+        "score": 20,
+        "max": 25
+      },
+      "ai_crawler_policy": {
+        "score": 20,
+        "max": 20
+      },
+      "semantic_structure": {
+        "score": 15,
+        "max": 15
+      },
+      "security_posture": {
+        "score": 11,
+        "max": 15
+      }
+    },
+    "protocol_discovery": {
+      "a2a_agent_card": {
+        "url": "https://apify.com/.well-known/agent.json",
+        "status_code": 404,
+        "present": false,
+        "preview": null
+      },
+      "a2a_agent_card_v2": {
+        "url": "https://apify.com/.well-known/agent-card.json",
+        "status_code": 404,
+        "present": false,
+        "preview": null
+      },
+      "mcp_server_card": {
+        "url": "https://apify.com/.well-known/mcp.json",
+        "status_code": 200,
+        "present": true,
+        "preview": {
+          "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+          "name": "com.apify/apify-mcp-server",
+          "title": "Apify",
+          "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store ⚡",
+          "version": "0.25.3"
+        }
+      },
+      "mcp_well_known_card": {
+        "url": "https://apify.com/.well-known/mcp/server-card.json",
+        "status_code": 200,
+        "present": true,
+        "preview": {
+          "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+          "name": "com.apify/apify-mcp-server",
+          "title": "Apify",
+          "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store ⚡",
+          "version": "0.25.3"
+        }
+      },
+      "ai_plugin_manifest": {
+        "url": "https://apify.com/.well-known/ai-plugin.json",
+        "status_code": 404,
+        "present": false,
+        "preview": null
+      },
+      "security_txt": {
+        "url": "https://apify.com/.well-known/security.txt",
+        "status_code": 200,
+        "present": true,
+        "preview": [
+          "Policy: https://docs.apify.com/security/vulnerability-disclosure",
+          "Contact: mailto:security@apify.com",
+          "Expires: 2035-01-01T00:00:00.000Z",
+          "Preferred-Languages: en"
+        ]
+      }
+    },
+    "llms_txt": {
+      "present": true,
+      "valid_spec": true,
+      "content_type": "text/plain; charset=UTF-8",
+      "has_h1_title": true,
+      "has_summary_blockquote": true,
+      "h2_sections_count": 9,
+      "h2_sections_sample": [
+        "Main pages",
+        "Apify Partners",
+        "Apify support programs",
+        "Use cases",
+        "Apify documentation",
+        "Apify Academy",
+        "Apify API",
+        "Actors"
+      ],
+      "markdown_links_count": 75,
+      "byte_length": 18138,
+      "estimated_tokens": 3153,
+      "url": "https://apify.com/llms.txt"
+    },
+    "llms_full_txt": {
+      "url": "https://apify.com/llms-full.txt",
+      "present": false,
+      "status_code": 404,
+      "byte_length": 0
+    },
+    "ai_crawler_policy": {
+      "robots_txt_present": true,
+      "url": "https://apify.com/robots.txt",
+      "policy_tier": "open_to_ai",
+      "allowed_bots_count": 16,
+      "blocked_bots_count": 0,
+      "search_bots_allowed": 7,
+      "search_bots_total": 7,
+      "training_bots_allowed": 9,
+      "training_bots_total": 9,
+      "declared_sitemaps": [
+        "https://apify.com/sitemap.xml"
+      ],
+      "crawler_matrix": {
+        "GPTBot": {
+          "vendor": "OpenAI",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "OAI-SearchBot": {
+          "vendor": "OpenAI",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "ChatGPT-User": {
+          "vendor": "OpenAI",
+          "role": "user_fetch",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "ClaudeBot": {
+          "vendor": "Anthropic",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Claude-Web": {
+          "vendor": "Anthropic",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "anthropic-ai": {
+          "vendor": "Anthropic",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "PerplexityBot": {
+          "vendor": "Perplexity",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Google-Extended": {
+          "vendor": "Google",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Googlebot": {
+          "vendor": "Google",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Applebot-Extended": {
+          "vendor": "Apple",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Meta-ExternalAgent": {
+          "vendor": "Meta",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Amazonbot": {
+          "vendor": "Amazon",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "Bytespider": {
+          "vendor": "ByteDance",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "CCBot": {
+          "vendor": "CommonCrawl",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "DuckAssistBot": {
+          "vendor": "DuckDuckGo",
+          "role": "search",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        },
+        "cohere-ai": {
+          "vendor": "Cohere",
+          "role": "training",
+          "status": "allowed",
+          "matched_via": "wildcard"
+        }
+      }
+    },
+    "semantic_structure": {
+      "sitemap_present": true,
+      "sitemap_url": "https://apify.com/sitemap.xml",
+      "jsonld_count": 3,
+      "jsonld_types": [
+        "ContactPoint",
+        "CreativeWork",
+        "ImageObject",
+        "Offer",
+        "Organization",
+        "PostalAddress",
+        "SoftwareApplication",
+        "WebSite"
+      ],
+      "has_canonical": true,
+      "canonical_url": "https://apify.com",
+      "og_tags_count": 11,
+      "rss_atom_feeds": [],
+      "visible_word_count": 1606,
+      "html_bytes": 350039,
+      "js_only_spa_risk": false
+    },
+    "security_posture": {
+      "https_enforced": true,
+      "present_headers": [
+        "HSTS",
+        "CSP",
+        "X-Content-Type-Options",
+        "X-Frame-Options"
+      ],
+      "missing_headers": [
+        "Referrer-Policy",
+        "Permissions-Policy"
+      ],
+      "server_header": null
+    },
+    "homepage": {
+      "title": "Apify: Marketplace of ready-to-run tools for AI",
+      "meta_description": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
+      "final_url": "https://apify.com/"
+    },
+    "remediations": [
+      {
+        "priority": "high",
+        "pillar": "agent_protocols",
+        "action": "Publish a Google A2A Agent Card at /.well-known/agent.json so autonomous agents can discover your capabilities."
+      },
+      {
+        "priority": "low",
+        "pillar": "llm_content",
+        "action": "Add /llms-full.txt for single-fetch documentation ingestion by RAG pipelines."
+      }
+    ],
+    "generated_artifacts": {
+      "llms_txt_draft": "# Apify: Marketplace of ready-to-run tools for AI\n\n> Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.\n\n## Core Pages\n- [Homepage](https://apify.com/): Primary entry point for apify.com\n- [Sitemap](https://apify.com/sitemap.xml): XML index of public URLs\n- [Enterprise](https://apify.com/enterprise)\n- [Startups](https://apify.com/resources/startups)\n- [Universities](https://apify.com/resources/universities)\n- [Nonprofits](https://apify.com/resources/nonprofits)\n- [Data for generative AI](https://apify.com/use-cases/data-for-generative-ai)\n- [Data for AI agents](https://apify.com/use-cases/data-for-ai-agents)\n- [Lead generation](https://apify.com/use-cases/lead-generation)\n- [Market research](https://apify.com/use-cases/market-research)\n- [View more →](https://apify.com/use-cases)\n- [Professional services](https://apify.com/professional-services)\n- [Apify Partners](https://apify.com/partners)\n- [Start here!Ready-to-run tools for your AI agents and apps. Just pick one and go.](https://apify.com/store)\n",
+      "a2a_agent_json_draft": {
+        "name": "Apify: Marketplace of ready-to-run tools for AI",
+        "description": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
+        "url": "https://apify.com",
+        "version": "1.0.0",
+        "documentationUrl": "https://apify.com/llms.txt",
+        "capabilities": {
+          "streaming": false,
+          "pushNotifications": false,
+          "stateTransitionHistory": false
+        },
+        "defaultInputModes": [
+          "text/plain"
+        ],
+        "defaultOutputModes": [
+          "text/plain",
+          "application/json"
+        ],
+        "skills": [
+          {
+            "id": "public-knowledge",
+            "name": "Public Site Information",
+            "description": "Discover public pages, products, and documentation on apify.com.",
+            "tags": [
+              "discovery",
+              "documentation",
+              "public"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

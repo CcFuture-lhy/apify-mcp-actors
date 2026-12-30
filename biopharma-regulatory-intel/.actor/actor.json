@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "biopharma-regulatory-intel",
+  "title": "Biopharma Drug & Clinical Catalyst Intelligence (ClinicalTrials.gov v2 + openFDA)",
+  "description": "Cross-correlate live ClinicalTrials.gov v2 trials, upcoming primary completion catalysts, openFDA Drugs@FDA approvals, Class I/II/III enforcement recalls, and FAERS pharmacovigilance adverse-event signals into one structured JSON regulatory dossier — zero API keys, dual-mode Apify Actor + MCP Server.",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-empty"
+  },
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

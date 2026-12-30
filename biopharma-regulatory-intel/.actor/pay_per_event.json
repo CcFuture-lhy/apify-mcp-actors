@@ -1,0 +1,23 @@
+[
+  {
+    "apify-actor-start": {
+      "eventTitle": "Actor start",
+      "eventDescription": "Flat initialization charge per Actor run.",
+      "eventPriceUsd": 0.002
+    }
+  },
+  {
+    "drug-dossier": {
+      "eventTitle": "Cross-Correlated Drug Regulatory Dossier",
+      "eventDescription": "4-source dossier (ClinicalTrials.gov v2 + openFDA Drugs@FDA + Recalls + FAERS pharmacovigilance signals) per drug.",
+      "eventPriceUsd": 0.015
+    }
+  },
+  {
+    "trial-catalyst-item": {
+      "eventTitle": "Clinical Trial Catalyst Record",
+      "eventDescription": "Structured ClinicalTrials.gov v2 catalyst item in catalyst_screen mode.",
+      "eventPriceUsd": 0.003
+    }
+  }
+]
