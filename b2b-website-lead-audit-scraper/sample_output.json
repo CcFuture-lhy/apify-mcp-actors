@@ -1,0 +1,109 @@
+[
+  {
+    "input_url": "https://proroofingboston.com",
+    "final_url": "https://proroofingboston.com/",
+    "domain": "proroofingboston.com",
+    "http_status": 200,
+    "pages_crawled": [
+      "https://proroofingboston.com/",
+      "https://proroofingboston.com/services/",
+      "https://proroofingboston.com/services/commercial/"
+    ],
+    "title": "Professional Roofing Contractors, Inc. - Commercial, Slate, Custom Copper, Rubber, EPDM, Steeple",
+    "title_length": 96,
+    "meta_description": "Greater Boston roof repair and roof replacement contractors specializing in commericial, industrial, custom copper, slate roofing, low slope roofing",
+    "emails": [
+      "office@proroofingboston.com",
+      "patrick@proroofingboston.com"
+    ],
+    "primary_email": "office@proroofingboston.com",
+    "phones": [
+      "978-744-6888"
+    ],
+    "clickable_tel_links": [],
+    "social_links": {},
+    "tech_stack": [
+      "Cloudflare",
+      "Google Analytics 4",
+      "WordPress"
+    ],
+    "forms_detected": 4,
+    "has_mobile_viewport": true,
+    "h1_count": 1,
+    "copyright_year": null,
+    "redesign_opportunity_score": 14,
+    "lead_priority": "low",
+    "detected_issues": [
+      "Phone number displayed in text but not clickable (missing tel: link)"
+    ],
+    "audited_at": "2026-12-30T15:35:37.811232+00:00"
+  },
+  {
+    "input_url": "https://restonlaw.com",
+    "final_url": "https://restonlaw.com/",
+    "domain": "restonlaw.com",
+    "http_status": 200,
+    "pages_crawled": [
+      "https://restonlaw.com/",
+      "https://restonlaw.com/contact-us/",
+      "https://restonlaw.com/about-us/"
+    ],
+    "title": "Reston Virginia Business Lawyers - Reston Law Group - Reston Business Attorneys - Virginia Business Attorneys | Reston Virginia Law Firm - Reston Law Group - Reston Law Home Page -Reston Lawyers | Res",
+    "title_length": 3736,
+    "meta_description": "Northern Virginia-based Reston Law Group's legal practices focus on Corporate & Business, Government Contracts, Intellectual Property, Tax & Litigation. Reston Virginia Law Firm - Reston Law Group - Home Page - Reston Lawyers |Reston Virgin",
+    "emails": [
+      "info@restonlaw.com",
+      "rpalbrecht@restonlaw.com",
+      "jbonello@restonlaw.com",
+      "mbrennan@restonlaw.com",
+      "kbrody@restonlaw.com",
+      "kdavid@restonlaw.com",
+      "tdavid@restonlaw.com",
+      "sdondershine@restonlaw.com",
+      "jfenty@restonlaw.com",
+      "pfish@restonlaw.com",
+      "ojowyk@restonlaw.com",
+      "mkerrigan@restonlaw.com",
+      "klearned@restonlaw.com",
+      "jreed@restonlaw.com",
+      "lrhodes@restonlaw.com"
+    ],
+    "primary_email": "info@restonlaw.com",
+    "phones": [
+      "703 483-2810",
+      "703-483-2810",
+      "703-264-2226",
+      "571.446.2844",
+      "703.304.0086",
+      "571.446.2846"
+    ],
+    "clickable_tel_links": [
+      "(703)483-2810",
+      "+1-703-483-2810",
+      "+17034832810",
+      "7034832810",
+      "5714462844",
+      "7033040086"
+    ],
+    "social_links": {
+      "linkedin": "https://www.linkedin.com/company/restonlaw",
+      "facebook": "https://www.facebook.com/profile.php?id=100087233434953",
+      "x_twitter": "https://twitter.com/RestonLawGroup"
+    },
+    "tech_stack": [
+      "Cloudflare",
+      "Google Analytics 4",
+      "WordPress"
+    ],
+    "forms_detected": 5,
+    "has_mobile_viewport": true,
+    "h1_count": 60,
+    "copyright_year": 2026,
+    "redesign_opportunity_score": 15,
+    "lead_priority": "low",
+    "detected_issues": [
+      "Overly long keyword-stuffed <title> tag (3736 chars)"
+    ],
+    "audited_at": "2026-12-30T15:35:40.676302+00:00"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "title": "B2B Website Email, Contact, Tech Stack & Lead Audit Input",
+  "description": "Provide company website URLs to extract verified emails, phones, social profiles, tech stack, SEO/UX issues, and AI sales pitch hooks.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs to Enrich & Audit",
+      "type": "array",
+      "description": "List of company website URLs or domains (e.g., https://proroofingboston.com, stripe.com).",
+      "editor": "stringList",
+      "prefill": [
+        "https://proroofingboston.com",
+        "https://restonlaw.com"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "crawlContactPages": {
+      "title": "Also Crawl /contact and /about Pages",
+      "type": "boolean",
+      "description": "Follow internal contact/about links (up to maxPagesPerSite) to maximize email & phone discovery.",
+      "default": true
+    },
+    "maxPagesPerSite": {
+      "title": "Max Pages per Website",
+      "type": "integer",
+      "description": "Maximum HTML pages fetched per domain (1 to 5).",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 5
+    },
+    "timeoutSeconds": {
+      "title": "HTTP Timeout (Seconds)",
+      "type": "integer",
+      "description": "Per-request timeout in seconds.",
+      "default": 12,
+      "minimum": 3,
+      "maximum": 30
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

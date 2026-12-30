@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "B2B Website Contact & Lead Audit Output",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Enriched B2B Lead Records",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

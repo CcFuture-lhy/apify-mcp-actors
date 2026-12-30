@@ -1,0 +1,18 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": [
+    {
+      "eventName": "apify-actor-start",
+      "eventTitle": "Actor start",
+      "eventDescription": "Base charge for starting a B2B Website Contact & Lead Audit run.",
+      "eventPriceUsd": 0.001
+    },
+    {
+      "eventName": "website-enriched",
+      "eventTitle": "Website enriched & audited",
+      "eventDescription": "Per company website crawled for verified emails, phones, social links, tech stack, SEO/mobile flaws, and redesign opportunity score.",
+      "eventPriceUsd": 0.004
+    }
+  ]
+}

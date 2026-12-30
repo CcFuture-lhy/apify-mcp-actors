@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-website-lead-audit-scraper",
+  "title": "B2B Website Email, Contact, Tech Stack & Lead Audit Scraper",
+  "description": "Extract verified emails, phone numbers, social links, CMS/analytics tech stack, SEO/mobile flaws, and a 0-100 Website Redesign Opportunity Score from any list of company URLs. Fast 256MB HTTP crawler built for Clay, n8n, Make, sales agencies, and AI SDR agents (Apify + MCP).",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-empty"
+  },
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}
