@@ -1,0 +1,228 @@
+{
+  "actorSpecification": 1,
+  "title": "B2B Website Contact, Tech Stack & Lead Audit Dataset",
+  "description": "Structured B2B lead enrichment records with deduplicated emails, phone numbers, clickable tel: verification, social links, CMS/analytics tech stack, SEO/UX flaws, and a 0-100 Website Redesign Opportunity Score.",
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "input_url": {
+        "type": "string",
+        "title": "Input URL",
+        "description": "Original URL or domain supplied in Actor input."
+      },
+      "final_url": {
+        "type": "string",
+        "title": "Final URL",
+        "description": "Resolved destination URL after redirects."
+      },
+      "domain": {
+        "type": "string",
+        "title": "Domain",
+        "description": "Normalized company hostname."
+      },
+      "http_status": {
+        "type": ["integer", "null"],
+        "title": "HTTP Status",
+        "description": "HTTP response status code of the landing page."
+      },
+      "pages_crawled": {
+        "type": "array",
+        "title": "Pages Crawled",
+        "description": "List of homepage and internal contact/about pages fetched.",
+        "items": {
+          "type": "string"
+        }
+      },
+      "title": {
+        "type": "string",
+        "title": "Page Title",
+        "description": "HTML <title> text of the homepage."
+      },
+      "title_length": {
+        "type": "integer",
+        "title": "Title Length",
+        "description": "Character length of the HTML <title> tag."
+      },
+      "meta_description": {
+        "type": "string",
+        "title": "Meta Description",
+        "description": "Meta description content extracted from the homepage."
+      },
+      "emails": {
+        "type": "array",
+        "title": "Emails",
+        "description": "Deduplicated verified public business email addresses found across crawled pages.",
+        "items": {
+          "type": "string"
+        }
+      },
+      "primary_email": {
+        "type": ["string", "null"],
+        "title": "Primary Email",
+        "description": "Best-ranked contact email address for outreach."
+      },
+      "phones": {
+        "type": "array",
+        "title": "Phones",
+        "description": "Extracted public telephone numbers.",
+        "items": {
+          "type": "string"
+        }
+      },
+      "clickable_tel_links": {
+        "type": "array",
+        "title": "Clickable tel: Links",
+        "description": "Telephone numbers exposed via clickable tel: links.",
+        "items": {
+          "type": "string"
+        }
+      },
+      "social_links": {
+        "type": "object",
+        "title": "Social Links",
+        "description": "Map of discovered social profile URLs (LinkedIn, Facebook, Instagram, X/Twitter, YouTube, TikTok)."
+      },
+      "tech_stack": {
+        "type": "array",
+        "title": "Tech Stack",
+        "description": "Detected CMS, frameworks, CDNs, analytics, ad pixels, and CRM/booking tools.",
+        "items": {
+          "type": "string"
+        }
+      },
+      "forms_detected": {
+        "type": "integer",
+        "title": "Forms Detected",
+        "description": "Total HTML lead/contact/booking forms found across crawled pages."
+      },
+      "has_mobile_viewport": {
+        "type": "boolean",
+        "title": "Mobile Viewport",
+        "description": "Whether the site declares a responsive viewport meta tag."
+      },
+      "h1_count": {
+        "type": "integer",
+        "title": "H1 Count",
+        "description": "Number of <h1> elements detected on the homepage."
+      },
+      "copyright_year": {
+        "type": ["integer", "null"],
+        "title": "Copyright Year",
+        "description": "Latest copyright year parsed from the footer."
+      },
+      "redesign_opportunity_score": {
+        "type": "integer",
+        "title": "Redesign Opportunity Score (0-100)",
+        "description": "Composite 0-100 score quantifying website redesign & conversion uplift opportunity."
+      },
+      "lead_priority": {
+        "type": "string",
+        "title": "Lead Priority",
+        "description": "Lead tier classification (hot, warm, low, or error)."
+      },
+      "detected_issues": {
+        "type": "array",
+        "title": "Detected Issues",
+        "description": "Specific UX, SEO, mobile, HTTPS, and conversion issues usable as outreach pitch hooks.",
+        "items": {
+          "type": "string"
+        }
+      },
+      "audited_at": {
+        "type": "string",
+        "title": "Audited At",
+        "description": "UTC ISO-8601 timestamp when the website was enriched."
+      },
+      "error": {
+        "type": ["string", "null"],
+        "title": "Error",
+        "description": "Error message if the target URL could not be fetched."
+      }
+    },
+    "required": [
+      "input_url",
+      "lead_priority"
+    ]
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "description": "Enriched B2B contact details, tech stack, redesign score, and pitch hooks per website.",
+      "transformation": {
+        "fields": [
+          "domain",
+          "lead_priority",
+          "redesign_opportunity_score",
+          "primary_email",
+          "emails",
+          "phones",
+          "tech_stack",
+          "detected_issues",
+          "forms_detected",
+          "has_mobile_viewport",
+          "copyright_year",
+          "final_url",
+          "audited_at"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "lead_priority": {
+            "label": "Lead Priority",
+            "format": "text"
+          },
+          "redesign_opportunity_score": {
+            "label": "Redesign Score",
+            "format": "number"
+          },
+          "primary_email": {
+            "label": "Primary Email",
+            "format": "text"
+          },
+          "emails": {
+            "label": "All Emails",
+            "format": "array"
+          },
+          "phones": {
+            "label": "Phones",
+            "format": "array"
+          },
+          "tech_stack": {
+            "label": "Tech Stack",
+            "format": "array"
+          },
+          "detected_issues": {
+            "label": "Detected Issues",
+            "format": "array"
+          },
+          "forms_detected": {
+            "label": "Forms",
+            "format": "number"
+          },
+          "has_mobile_viewport": {
+            "label": "Mobile Viewport",
+            "format": "boolean"
+          },
+          "copyright_year": {
+            "label": "Copyright Year",
+            "format": "number"
+          },
+          "final_url": {
+            "label": "Website URL",
+            "format": "link"
+          },
+          "audited_at": {
+            "label": "Audited At",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

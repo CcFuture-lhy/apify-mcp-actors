@@ -1,0 +1,191 @@
+{
+  "actorSpecification": 1,
+  "title": "Agentic Web & AI-Discovery Readiness Audit Dataset",
+  "description": "Structured per-domain AI-agent readiness scores across 5 pillars (A2A/MCP discovery, llms.txt, 16-bot robots.txt policy, semantic HTML/JSON-LD, and HTTP security headers), prioritized remediations, and optional starter artifacts.",
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "domain": {
+        "type": "string",
+        "title": "Domain",
+        "description": "Normalized hostname of the audited website."
+      },
+      "origin": {
+        "type": "string",
+        "title": "Origin URL",
+        "description": "Normalized HTTPS/HTTP origin URL."
+      },
+      "audited_at": {
+        "type": "string",
+        "title": "Audited At",
+        "description": "UTC ISO-8601 timestamp of the audit."
+      },
+      "reachable": {
+        "type": "boolean",
+        "title": "Reachable",
+        "description": "Whether the target homepage responded successfully."
+      },
+      "http_status": {
+        "type": ["integer", "null"],
+        "title": "HTTP Status",
+        "description": "HTTP status code returned by the homepage."
+      },
+      "overall_score": {
+        "type": "integer",
+        "title": "Overall Score (0-100)",
+        "description": "Composite 0-100 Agentic Web Readiness score across all 5 pillars."
+      },
+      "grade": {
+        "type": "string",
+        "title": "Grade",
+        "description": "Letter grade (A, B, C, D, F) derived from overall_score."
+      },
+      "pillars": {
+        "type": "object",
+        "title": "Pillar Scores",
+        "description": "Breakdown of scores across agent_protocols, llm_content, ai_crawler_policy, semantic_structure, and security_posture."
+      },
+      "protocol_discovery": {
+        "type": "object",
+        "title": "Protocol Discovery",
+        "description": "Presence and previews of /.well-known/agent.json, agent-card.json, mcp.json, mcp/server-card.json, ai-plugin.json, and security.txt."
+      },
+      "llms_txt": {
+        "type": "object",
+        "title": "llms.txt Analysis",
+        "description": "Spec compliance, H1/blockquote/H2 structure, link counts, and token estimates for /llms.txt."
+      },
+      "llms_full_txt": {
+        "type": "object",
+        "title": "llms-full.txt Analysis",
+        "description": "Presence, HTTP status, and size of /llms-full.txt."
+      },
+      "ai_crawler_policy": {
+        "type": "object",
+        "title": "AI Crawler Policy",
+        "description": "RFC 9309 robots.txt classification and 16-bot allow/block matrix."
+      },
+      "semantic_structure": {
+        "type": "object",
+        "title": "Semantic Structure",
+        "description": "Sitemap, Schema.org JSON-LD, OpenGraph, canonical tags, word count, and JS-only SPA risk."
+      },
+      "security_posture": {
+        "type": "object",
+        "title": "Security Posture",
+        "description": "HTTPS enforcement and HTTP security header audit."
+      },
+      "homepage": {
+        "type": "object",
+        "title": "Homepage Metadata",
+        "description": "Title, meta description, and resolved final URL."
+      },
+      "remediations": {
+        "type": "array",
+        "title": "Prioritized Remediations",
+        "description": "Actionable remediation checklist ranked by priority."
+      },
+      "generated_artifacts": {
+        "type": "object",
+        "title": "Generated Starter Artifacts",
+        "description": "Optional auto-generated llms.txt and /.well-known/agent.json drafts."
+      }
+    },
+    "required": [
+      "domain",
+      "origin",
+      "audited_at",
+      "reachable",
+      "overall_score",
+      "grade"
+    ]
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "description": "Key Agentic Web Readiness metrics per audited domain.",
+      "transformation": {
+        "flatten": [
+          "llms_txt",
+          "ai_crawler_policy",
+          "semantic_structure",
+          "security_posture",
+          "protocol_discovery"
+        ],
+        "fields": [
+          "domain",
+          "overall_score",
+          "grade",
+          "reachable",
+          "llms_txt.present",
+          "protocol_discovery.a2a_agent_card.present",
+          "protocol_discovery.mcp_server_card.present",
+          "ai_crawler_policy.policy_tier",
+          "ai_crawler_policy.allowed_bots_count",
+          "semantic_structure.js_only_spa_risk",
+          "security_posture.https_enforced",
+          "origin",
+          "audited_at"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "overall_score": {
+            "label": "Score (0-100)",
+            "format": "number"
+          },
+          "grade": {
+            "label": "Grade",
+            "format": "text"
+          },
+          "reachable": {
+            "label": "Reachable",
+            "format": "boolean"
+          },
+          "llms_txt.present": {
+            "label": "llms.txt",
+            "format": "boolean"
+          },
+          "protocol_discovery.a2a_agent_card.present": {
+            "label": "A2A Card",
+            "format": "boolean"
+          },
+          "protocol_discovery.mcp_server_card.present": {
+            "label": "MCP Card",
+            "format": "boolean"
+          },
+          "ai_crawler_policy.policy_tier": {
+            "label": "AI Crawler Policy",
+            "format": "text"
+          },
+          "ai_crawler_policy.allowed_bots_count": {
+            "label": "Allowed AI Bots",
+            "format": "number"
+          },
+          "semantic_structure.js_only_spa_risk": {
+            "label": "JS-Only SPA Risk",
+            "format": "boolean"
+          },
+          "security_posture.https_enforced": {
+            "label": "HTTPS",
+            "format": "boolean"
+          },
+          "origin": {
+            "label": "Origin URL",
+            "format": "link"
+          },
+          "audited_at": {
+            "label": "Audited At",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

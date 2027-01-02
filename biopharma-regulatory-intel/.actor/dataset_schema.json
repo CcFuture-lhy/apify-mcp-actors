@@ -1,0 +1,272 @@
+{
+  "actorSpecification": 1,
+  "title": "Biopharma Regulatory & Clinical Catalyst Intelligence Dataset",
+  "description": "Cross-correlated 4-source drug dossiers (ClinicalTrials.gov v2 + openFDA Drugs@FDA, Recalls & FAERS) in drug_dossier mode, or structured clinical trial catalyst records in catalyst_screen mode.",
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "drug_name": {
+        "type": "string",
+        "title": "Drug / Compound Name",
+        "description": "Queried generic or brand drug name (drug_dossier mode)."
+      },
+      "generated_at": {
+        "type": "string",
+        "title": "Generated At",
+        "description": "UTC ISO-8601 timestamp when the dossier was compiled."
+      },
+      "assessment": {
+        "type": "object",
+        "title": "Regulatory & Safety Assessment",
+        "description": "Deterministic regulatory maturity, clinical momentum, safety risk level, risk flags, nearest catalyst, and executive summary."
+      },
+      "clinical_trials": {
+        "type": "object",
+        "title": "ClinicalTrials.gov v2 Summary",
+        "description": "Matching studies, phase distribution, and chronologically sorted upcoming primary completion catalysts."
+      },
+      "fda_approvals": {
+        "type": "object",
+        "title": "openFDA Drugs@FDA Approvals",
+        "description": "Official NDA/BLA/ANDA applications, sponsors, brand/generic names, and approval dates."
+      },
+      "fda_recalls": {
+        "type": "object",
+        "title": "openFDA Enforcement Recalls",
+        "description": "Class I/II/III recall counts and enforcement details."
+      },
+      "faers_pharmacovigilance": {
+        "type": "object",
+        "title": "openFDA FAERS Signals",
+        "description": "Aggregated FAERS report volume, serious ratio, and top MedDRA adverse reactions."
+      },
+      "nct_id": {
+        "type": "string",
+        "title": "NCT ID",
+        "description": "ClinicalTrials.gov identifier (catalyst_screen mode)."
+      },
+      "url": {
+        "type": ["string", "null"],
+        "title": "Study URL",
+        "description": "Direct ClinicalTrials.gov study URL (catalyst_screen mode)."
+      },
+      "brief_title": {
+        "type": "string",
+        "title": "Trial Title",
+        "description": "Brief title of the clinical study (catalyst_screen mode)."
+      },
+      "overall_status": {
+        "type": "string",
+        "title": "Overall Status",
+        "description": "Clinical trial recruitment/completion status (catalyst_screen mode)."
+      },
+      "phases": {
+        "type": "array",
+        "title": "Trial Phases",
+        "description": "Clinical phase list such as PHASE2, PHASE3 (catalyst_screen mode).",
+        "items": {
+          "type": "string"
+        }
+      },
+      "study_type": {
+        "type": "string",
+        "title": "Study Type",
+        "description": "INTERVENTIONAL or OBSERVATIONAL (catalyst_screen mode)."
+      },
+      "enrollment": {
+        "type": ["integer", "null"],
+        "title": "Enrollment",
+        "description": "Target or actual participant count (catalyst_screen mode)."
+      },
+      "lead_sponsor": {
+        "type": "string",
+        "title": "Lead Sponsor",
+        "description": "Primary study sponsor organization (catalyst_screen mode)."
+      },
+      "lead_sponsor_class": {
+        "type": "string",
+        "title": "Sponsor Class",
+        "description": "INDUSTRY, NIH, OTHER, etc. (catalyst_screen mode)."
+      },
+      "conditions": {
+        "type": "array",
+        "title": "Conditions",
+        "description": "Target disease conditions (catalyst_screen mode).",
+        "items": {
+          "type": "string"
+        }
+      },
+      "interventions": {
+        "type": "array",
+        "title": "Interventions",
+        "description": "Drug or behavioral interventions studied (catalyst_screen mode)."
+      },
+      "start_date": {
+        "type": ["string", "null"],
+        "title": "Start Date",
+        "description": "Study start date (catalyst_screen mode)."
+      },
+      "primary_completion_date": {
+        "type": ["string", "null"],
+        "title": "Primary Completion Date",
+        "description": "Key catalyst readout date (catalyst_screen mode)."
+      },
+      "completion_date": {
+        "type": ["string", "null"],
+        "title": "Completion Date",
+        "description": "Estimated or actual study completion date (catalyst_screen mode)."
+      },
+      "last_update_post_date": {
+        "type": ["string", "null"],
+        "title": "Last Updated",
+        "description": "Date of most recent ClinicalTrials.gov registry update (catalyst_screen mode)."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "description": "Cross-correlated regulatory, catalyst, recall, and FAERS safety summary per drug.",
+      "transformation": {
+        "flatten": [
+          "assessment",
+          "clinical_trials",
+          "fda_approvals",
+          "fda_recalls",
+          "faers_pharmacovigilance"
+        ],
+        "fields": [
+          "drug_name",
+          "assessment.regulatory_maturity",
+          "assessment.clinical_momentum",
+          "assessment.safety_risk_level",
+          "clinical_trials.total_matching_studies",
+          "fda_approvals.total_applications",
+          "fda_recalls.total_recalls",
+          "faers_pharmacovigilance.total_reports",
+          "faers_pharmacovigilance.serious_ratio",
+          "assessment.nearest_catalyst.nct_id",
+          "assessment.nearest_catalyst.primary_completion_date",
+          "assessment.executive_summary",
+          "generated_at"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "drug_name": {
+            "label": "Drug / Compound",
+            "format": "text"
+          },
+          "assessment.regulatory_maturity": {
+            "label": "Regulatory Status",
+            "format": "text"
+          },
+          "assessment.clinical_momentum": {
+            "label": "Clinical Momentum",
+            "format": "text"
+          },
+          "assessment.safety_risk_level": {
+            "label": "Safety Risk",
+            "format": "text"
+          },
+          "clinical_trials.total_matching_studies": {
+            "label": "Matching Trials",
+            "format": "number"
+          },
+          "fda_approvals.total_applications": {
+            "label": "FDA Apps",
+            "format": "number"
+          },
+          "fda_recalls.total_recalls": {
+            "label": "FDA Recalls",
+            "format": "number"
+          },
+          "faers_pharmacovigilance.total_reports": {
+            "label": "FAERS Reports",
+            "format": "number"
+          },
+          "faers_pharmacovigilance.serious_ratio": {
+            "label": "Serious Ratio",
+            "format": "number"
+          },
+          "assessment.nearest_catalyst.nct_id": {
+            "label": "Nearest Catalyst",
+            "format": "text"
+          },
+          "assessment.nearest_catalyst.primary_completion_date": {
+            "label": "Catalyst Date",
+            "format": "text"
+          },
+          "assessment.executive_summary": {
+            "label": "Executive Summary",
+            "format": "text"
+          },
+          "generated_at": {
+            "label": "Generated At",
+            "format": "date"
+          }
+        }
+      }
+    },
+    "catalysts": {
+      "title": "Clinical Catalysts",
+      "description": "Tabular view for catalyst_screen mode trial records.",
+      "transformation": {
+        "fields": [
+          "nct_id",
+          "brief_title",
+          "overall_status",
+          "phases",
+          "lead_sponsor",
+          "enrollment",
+          "primary_completion_date",
+          "conditions",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "nct_id": {
+            "label": "NCT ID",
+            "format": "text"
+          },
+          "brief_title": {
+            "label": "Study Title",
+            "format": "text"
+          },
+          "overall_status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "phases": {
+            "label": "Phases",
+            "format": "array"
+          },
+          "lead_sponsor": {
+            "label": "Lead Sponsor",
+            "format": "text"
+          },
+          "enrollment": {
+            "label": "Enrollment",
+            "format": "number"
+          },
+          "primary_completion_date": {
+            "label": "Primary Completion",
+            "format": "text"
+          },
+          "conditions": {
+            "label": "Conditions",
+            "format": "array"
+          },
+          "url": {
+            "label": "ClinicalTrials.gov",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}
