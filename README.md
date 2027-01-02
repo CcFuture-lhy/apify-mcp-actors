@@ -2,7 +2,7 @@
 
 [![Apify MCP Actors CI](https://github.com/CcFuture-lhy/apify-mcp-actors/actions/workflows/ci.yml/badge.svg)](https://github.com/CcFuture-lhy/apify-mcp-actors/actions/workflows/ci.yml)
 
-Three production-ready, zero-CAPTCHA, 100%-public-data **dual-mode Apify Actors + zero-dependency Python stdio MCP Servers** (all 8 tools unified in root [`mcp_server.py`](./mcp_server.py) and [`Dockerfile`](./Dockerfile)) for AI agents (`Claude Desktop`, `Cursor`, `Windsurf`), Clay/n8n/Make workflows, and B2B developer pipelines.
+Three production-ready, zero-CAPTCHA, 100%-public-data **dual-mode Apify Actors + lightweight Python (`httpx` + stdlib) stdio MCP Servers** (all 8 tools unified in root [`mcp_server.py`](./mcp_server.py) and [`Dockerfile`](./Dockerfile)) for AI agents (`Claude Desktop`, `Cursor`, `Windsurf`), Clay/n8n/Make workflows, and B2B developer pipelines.
 
 | Actor / MCP Server | Apify Store | Public Data Sources (Zero API Key) | Exposed MCP Tools | Suggested PPE Pricing |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Three production-ready, zero-CAPTCHA, 100%-public-data **dual-mode Apify Actors 
 ## Why Dual-Mode (Hosted Apify MCP + Local Stdio MCP)?
 
 - **Zero-Setup Cloud MCP (`https://mcp.apify.com`)**: Connect all three tools to **Claude Desktop**, **Cursor**, or **Windsurf** in 10 seconds with no Python environment or local runtime needed.
-- **Zero-Dependency Local Stdio MCP (`python -m src.mcp_server`)**: Run directly from this open-source repo over JSON-RPC 2.0 stdio with only `httpx` + standard library.
+- **Lightweight Local Stdio MCP (`python mcp_server.py` or `python -m src.mcp_server`)**: Run directly from this open-source repo over JSON-RPC 2.0 stdio with only `httpx` + Python standard library.
 - **Ultra-Low Memory & Resilient**: Zero headless browser, `256 MB` minimum memory, SSRF-protected async `httpx` requests, and Apify Dataset Schema v1 (`dataset_schema.json`) views for clean tabular Console output.
 
 ---
