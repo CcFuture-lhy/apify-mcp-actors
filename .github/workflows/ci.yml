@@ -1,0 +1,29 @@
+name: Apify MCP Actors CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt pytest
+      - name: Test unified root MCP server
+        run: python -m unittest discover -s tests -v
+      - name: Test agent-web-readiness-auditor
+        working-directory: agent-web-readiness-auditor
+        run: python -m pytest tests -v
+      - name: Test biopharma-regulatory-intel
+        working-directory: biopharma-regulatory-intel
+        run: python -m pytest tests -v
+      - name: Test b2b-website-lead-audit-scraper
+        working-directory: b2b-website-lead-audit-scraper
+        run: python -m unittest discover -s tests -v

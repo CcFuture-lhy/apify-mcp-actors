@@ -1,6 +1,8 @@
 # Apify MCP Actors — Dual-Mode Apify Cloud Actors & Stdio MCP Servers
 
-Three production-ready, zero-CAPTCHA, 100%-public-data **dual-mode Apify Actors + zero-dependency Python stdio MCP Servers** for AI agents (`Claude Desktop`, `Cursor`, `Windsurf`), Clay/n8n/Make workflows, and B2B developer pipelines.
+[![Apify MCP Actors CI](https://github.com/CcFuture-lhy/apify-mcp-actors/actions/workflows/ci.yml/badge.svg)](https://github.com/CcFuture-lhy/apify-mcp-actors/actions/workflows/ci.yml)
+
+Three production-ready, zero-CAPTCHA, 100%-public-data **dual-mode Apify Actors + zero-dependency Python stdio MCP Servers** (all 8 tools unified in root [`mcp_server.py`](./mcp_server.py) and [`Dockerfile`](./Dockerfile)) for AI agents (`Claude Desktop`, `Cursor`, `Windsurf`), Clay/n8n/Make workflows, and B2B developer pipelines.
 
 | Actor / MCP Server | Apify Store | Public Data Sources (Zero API Key) | Exposed MCP Tools | Suggested PPE Pricing |
 |---|---|---|---|---|
@@ -33,7 +35,22 @@ Connect all three Actors at once via Apify's official Streamable HTTP MCP server
 }
 ```
 
-## Quick Connect: Local Stdio MCP (Claude Desktop, Cursor & Windsurf)
+## Quick Connect: Local Stdio MCP (Unified All-8-Tools Entrypoint)
+
+Run all 8 tools at once from the repo root (or via `docker build -t apify-mcp-actors . && docker run -i apify-mcp-actors`):
+
+```json
+{
+  "mcpServers": {
+    "apify-mcp-actors": {
+      "command": "python",
+      "args": ["/absolute/path/to/apify-mcp-actors/mcp_server.py"]
+    }
+  }
+}
+```
+
+Or run any individual sub-server standalone:
 
 ```json
 {
