@@ -1,6 +1,8 @@
 # Apify MCP Actors — Dual-Mode Apify Cloud Actors & Stdio MCP Servers
 
 [![Apify MCP Actors CI](https://github.com/CcFuture-lhy/apify-mcp-actors/actions/workflows/ci.yml/badge.svg)](https://github.com/CcFuture-lhy/apify-mcp-actors/actions/workflows/ci.yml)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ccfuture-lhy-apify-mcp-actors-65ea2252/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ccfuture-lhy-apify-mcp-actors-65ea2252)
+
 
 Three production-ready, zero-CAPTCHA, 100%-public-data **dual-mode Apify Actors + lightweight Python (`httpx` + stdlib) stdio MCP Servers** (all 8 tools unified in root [`mcp_server.py`](./mcp_server.py) and [`Dockerfile`](./Dockerfile)) for AI agents (`Claude Desktop`, `Cursor`, `Windsurf`), Clay/n8n/Make workflows, and B2B developer pipelines.
 
